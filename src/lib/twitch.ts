@@ -125,7 +125,7 @@ export async function getClips(): Promise<Clip[]> {
 
 /** Top 3 by EXP. [] = theCloud answered but nobody was active this past month; null = theCloud unreachable. */
 export async function getRanking(): Promise<RankItem[] | null> {
-  const real = await cloudGet<RankItem[]>('/ranking');
+  const real = await cloudGet<RankItem[]>('/ranking?type=exp&limit=3');
   if (real === null && mockMode()) return (await mock()).ranking;
   return real;
 }
