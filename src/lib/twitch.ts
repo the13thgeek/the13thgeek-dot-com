@@ -7,7 +7,7 @@
 // does nothing, unless PUBLIC_TWITCH_MOCK=true is set for a local `astro build && astro preview` test.
 // The deploy workflow never sets it.
 
-/** What theCloud's /twitch/live-data returns while live (a subset of Twitch's "stream" object). */
+/** What theCloud's /public/live-data returns while live (a subset of Twitch's "stream" object). */
 export interface LiveStream {
   title: string;
   game_name: string;
@@ -59,15 +59,12 @@ export function mockMode(): MockMode | null {
   return m === 'live' || m === 'offline' ? m : null;
 }
 
-// A generic: cloudPost<Vod[]>(...) promises a Vod[]. T is filled in by whoever calls it.
-async function cloudPost<T>(path: string, body?: object): Promise<T | null> {
+// A generic: cloudGet<Vod[]>(...) promises a Vod[]. T is filled in by whoever calls it.
+async function cloudGet<T>(path: string): Promise<T | null> {
   const base = import.meta.env.PUBLIC_CLOUD_URL;
   if (!base) return null;
   try {
-    const res = await fetch(`${base}${path}`, {
-      method: 'POST',
-      headers: { 'x-api-key': import.meta.env.PUBLIC_CLOUD_API_KEY, 'Content-Type': 'application/json' },
-      body: body ? JSON.stringify(body) : undefined,
+    const res = await fetch(`${base}/public${path}`, {
       signal: AbortSignal.timeout(8000), // a hung theCloud counts as down after 8s, so skeletons don't pulse forever
     });
     if (!res.ok) return null;
@@ -106,7 +103,7 @@ async function fetchLive(): Promise<LiveStream | null> {
     }
   } catch { }
 
-  const data = await cloudPost<LiveStream>('/twitch/live-data');
+  const data = await cloudGet<LiveStream>('/live-data');
   try {
     sessionStorage.setItem(KEY, JSON.stringify({ at: Date.now(), data }));
   } catch { }
@@ -115,20 +112,20 @@ async function fetchLive(): Promise<LiveStream | null> {
 }
 
 export async function getVods(): Promise<Vod[]> {
-  const real = await cloudPost<Vod[]>('/twitch/live-vods');
+  const real = await cloudGet<Vod[]>('/live-vods');
   if (real === null && mockMode()) return (await mock()).vods;
   return real ?? [];
 }
 
 export async function getClips(): Promise<Clip[]> {
-  const real = await cloudPost<Clip[]>('/twitch/live-clips');
+  const real = await cloudGet<Clip[]>('/live-clips');
   if (real === null && mockMode()) return (await mock()).clips;
   return real ?? [];
 }
 
 /** Top 3 by EXP. [] = theCloud answered but nobody was active this past month; null = theCloud unreachable. */
 export async function getRanking(): Promise<RankItem[] | null> {
-  const real = await cloudPost<RankItem[]>('/mainframe/ranking', { rank_type: 'exp', items_to_show: 3 });
+  const real = await cloudGet<RankItem[]>('/ranking');
   if (real === null && mockMode()) return (await mock()).ranking;
   return real;
 }
