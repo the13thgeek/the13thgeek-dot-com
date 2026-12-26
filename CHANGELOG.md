@@ -7,6 +7,11 @@ and version numbers follow the [release rules in the README](README.md#releases)
 
 Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 
+## [2.0.3] - 2026-12-26
+
+### Changed
+- [Global] Centralized versioning from `package.json`
+
 ## [2.0.2] - 2026-12-26
 
 ### Changed
