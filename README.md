@@ -78,8 +78,7 @@ Numbers only, no letter suffixes: after `2.0.1` comes `2.0.2`, not `2.0.1b`.
 To cut a release:
 
 1. In `CHANGELOG.md`, rename `[Unreleased]` to the new version and date, then add a fresh `[Unreleased]` above it.
-2. Run `npm version 2.1.0 --no-git-tag-version` with the new number. This updates `package.json` and the lock file.
-3. Update the number in `src/components/ds/SiteFooter.astro`, so the footer matches.
+2. Run `npm version patch --no-git-tag-version` (or `minor` / `major`). This updates `package.json`, the lock file and the footer.
 
 ## Artwork credits
 
