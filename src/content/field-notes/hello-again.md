@@ -8,7 +8,7 @@ categories: ["Journal"]
 tags: ["web-dev", "astro", "react", "php"]
 featuredImage: "/assets/field-notes/hello-again.webp"
 featuredImageAlt: "Baby Donkey Kong plushie sitting on a laptop keyboard, facing a screen with this post open in VS Code"
-draft: true
+draft: false
 ---
 
 In late December of 2011, I was spending my first winter in Winnipeg. Getting settled in my first full-time job as a web developer in a small design agency in the Exchange, hanging out with a group of newfound friends and getting acclimatized to the weather, I figured the time was ripe to restart blogging after a few years' break. So many things had happened since I stopped blogging in university: thesis, graduation, first job, work stress, migration to Canada. It had been a whirlwind. My life in Canada has been a rollercoaster ride as well - and fifteen years later, I'm ready to try again.
