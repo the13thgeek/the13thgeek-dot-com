@@ -30,6 +30,7 @@ const mmss = (min: number) => `-${String(min).padStart(2, '0')}:00`;
 
       <div class="oa__side s-4">
         <div class="tg-ticket tg-ticket--stacked oa__pass">
+          <div class="oa__art" aria-hidden="true"></div>
           <div class="oa__top">
             <span class="oa__k">{skin.title}<span class="tg-sr"> (stream title)</span></span>
             <h2 class="oa__title" data-live="title"></h2>
@@ -76,7 +77,7 @@ const mmss = (min: number) => `-${String(min).padStart(2, '0')}:00`;
   .oa__grid { grid-auto-rows: auto; align-items: stretch; }
 
   /* Screen: latest snapshot with a halftone overlay */
-  .oa__screen { position: relative; padding: 0; overflow: hidden; background: var(--chrome); aspect-ratio: 16 / 9; min-height: 0; }
+  .oa__screen { width: 100%; position: relative; padding: 0; overflow: hidden; background: var(--chrome); aspect-ratio: 16 / 9; min-height: 0; }
   .oa__screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .oa__screen::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(0,0,0,.22) 1px, transparent 1.4px); background-size: 4px 4px; pointer-events: none; }
   .oa__tl { position: absolute; top: 20px; left: 20px; z-index: 1; }
@@ -89,6 +90,15 @@ const mmss = (min: number) => `-${String(min).padStart(2, '0')}:00`;
   .oa__side { display: flex; flex-direction: column; gap: var(--space-1); }
   /* The notches and dashed line sit where the stub starts, whatever the title's length: stub has a fixed height */
   .oa__pass { flex: 1 0 auto; color: var(--ink); --stub-h: 92px; --cut: calc(100% - var(--stub-h)); }
+  /* Emblem panel: takes whatever height the title leaves free, and the emblem crops evenly */
+  .oa__pass { grid-template-rows: minmax(0, 1fr) auto auto; }
+  .oa__art { position: relative; overflow: hidden; background: var(--accent); }
+  .oa__art::before {
+    content: ""; position: absolute; inset: 0;
+    background: var(--light); opacity: .3;
+    -webkit-mask: url(/assets/global/emblem-13th.webp) right 1rem top 50% / 140px auto no-repeat;
+            mask: url(/assets/global/emblem-13th.webp) right 1rem top 50% / 140px auto no-repeat;
+  }
   .oa__top, .oa__stub { padding: var(--space-2); }
   .oa__top { display: flex; flex-direction: column; gap: 6px; justify-content: flex-end; }
   .oa__k { font-size: .85rem; font-weight: 700; color: var(--deep); }
@@ -121,6 +131,7 @@ const mmss = (min: number) => `-${String(min).padStart(2, '0')}:00`;
 
   @media (prefers-reduced-motion: reduce) { .oa__pill span { animation: none; } }
   @media (max-width: 63.99rem) {
+    .oa__art { min-height: 96px; }
     .oa__screen, .oa__side { grid-column: 1 / -1; }
     .oa__side { flex-direction: row; }
     .oa__pass { flex: 2; }
