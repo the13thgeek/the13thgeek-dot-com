@@ -1,7 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 
-import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import { satteri } from '@astrojs/markdown-satteri';
 import rehypeChatReplays from './src/lib/markdown/rehype-chat-replays';
@@ -18,7 +17,6 @@ export default defineConfig({
   },
   site: 'https://the13thgeek.com',
   integrations: [
-    react(),
     // The design system preview lives outside src/pages so it never ships with the site.
     // `npm run dev` still serves it at /dev/design-system; `astro build` leaves it out.
     {
