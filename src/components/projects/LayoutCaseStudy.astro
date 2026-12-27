@@ -105,7 +105,7 @@ const variantClass: Record<Variant, string> = {
           <p>{t.body}</p>
           {t.exp !== undefined && (
             <div class="cs-exp" role="img" aria-label={`Example EXP bar, ${t.exp}% to the next level`}>
-              <i style={`width:${t.exp}%`}></i>
+              <span style={`width:${t.exp}%`}></span>
             </div>
           )}
         </div>
@@ -219,7 +219,7 @@ const variantClass: Record<Variant, string> = {
   .cs-violet { background: var(--violet); color: #fff; }
 
   .cs-exp { height: 10px; border-radius: 99px; background: rgba(255, 255, 255, .18); overflow: hidden; margin-top: 6px; }
-  .cs-exp i { display: block; height: 100%; background: var(--accent); }
+  .cs-exp span { display: block; height: 100%; background: var(--accent); }
 
   .cs-pulse { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
   .cs-pulse::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--red); box-shadow: 0 0 0 0 rgba(214, 40, 57, .6); animation: cs-pl 1.6s infinite; }

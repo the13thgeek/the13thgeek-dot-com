@@ -16,7 +16,7 @@ const mmss = (min: number) => `-${String(min).padStart(2, '0')}:00`;
 <section class="tg-band tg-band--deep oa" id="on-air" hidden>
   <div class="tg-band__inner">
     <div class="oa__hd">
-      <span class="oa__pill"><i></i>On air</span>
+      <span class="oa__pill"><span></span>On air</span>
       <h1 class="tg-heading oa__h1"><span class="tg-heading__num" aria-hidden="true">01</span><span class="tg-heading__text">the13thgeek is live!</span></h1>
     </div>
 
@@ -69,7 +69,7 @@ const mmss = (min: number) => `-${String(min).padStart(2, '0')}:00`;
   .oa__h1 { color: #fff; margin-top: 12px; }
   .oa__h1 .tg-heading__text { padding: 0; }
   .oa__pill { display: inline-flex; align-items: center; gap: 8px; background: var(--red); color: #fff; font: 700 .8rem/1 var(--font-sans); letter-spacing: 1px; text-transform: uppercase; padding: 8px 14px; border-radius: var(--radius-pill); }
-  .oa__pill i { width: 8px; height: 8px; border-radius: 50%; background: #fff; animation: oa-pulse 1.6s ease-in-out infinite; }
+  .oa__pill span { width: 8px; height: 8px; border-radius: 50%; background: #fff; animation: oa-pulse 1.6s ease-in-out infinite; }
   @keyframes oa-pulse { 50% { opacity: .25; } }
   .dot { font-family: var(--font-dot); font-weight: 800; }
 

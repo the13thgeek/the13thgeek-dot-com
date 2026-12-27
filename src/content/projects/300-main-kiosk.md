@@ -103,7 +103,7 @@ It stayed running for 8 years - even beyond my tenure in the company and the act
 
 ### 2026 Reflections
 
-That was one of the most fun projects I've worked on not just because it's an interactive Web app, but one of the projects I worked on that I actually get to see people use and I gave me the chance to evaluate how my system worked and how it was perceived.
+That was one of the most fun projects I've worked on not just because it's an interactive Web app, but one of the projects I worked on that I actually get to see people use and it gave me the chance to evaluate how my system worked and how it was perceived.
 
 Working in web, I've been accustomed to making things work in a near-infinite amount of non-standard screen sizes. So with this project using a fixed resolution initially presenting a "limit," turns out I have a better control of things on a fixed medium. No worries about misaligning elements or rendering issues - I can easily assign something an X/Y value and they work as intended... just like print media!
 

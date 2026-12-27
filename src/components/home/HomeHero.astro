@@ -27,7 +27,7 @@ const peekCells = Array.from({ length: 30 }, (_, i) => ({
   <div class="tg-tile tg-tile--media home-peek s-4 r-5" role="img" aria-label="Photo of Aldreich, revealed as you play with the tiles"
     style="background-image:url(/assets/home/hero-profile-photo.webp)">
     <div class="home-peek__grid" aria-hidden="true">
-      {peekCells.map((c) => <i style={`opacity:${c.opacity};animation-delay:${c.delay}s`}></i>)}
+      {peekCells.map((c) => <span style={`opacity:${c.opacity};animation-delay:${c.delay}s`}></span>)}
     </div>
   </div>
 
@@ -47,7 +47,7 @@ const peekCells = Array.from({ length: 30 }, (_, i) => ({
 
 <script>
   // Hovering (or tapping) a tile flips it away for a few seconds to reveal the photo underneath
-  document.querySelectorAll<HTMLElement>('.home-peek__grid i').forEach((cell) => {
+  document.querySelectorAll<HTMLElement>('.home-peek__grid span').forEach((cell) => {
     const flip = () => {
       if (cell.classList.contains('off')) return;
       cell.classList.add('off');
@@ -73,11 +73,11 @@ const peekCells = Array.from({ length: 30 }, (_, i) => ({
 
   .home-peek { overflow: hidden; background-position: center; background-size: cover; }
   .home-peek__grid { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(10, 1fr); }
-  .home-peek__grid i { background: var(--accent); transition: transform .5s; animation: peek-sparkle 8s ease-in-out infinite; }
-  @media (forced-colors: active) { .home-peek__grid i { display: none; } }
-  .home-peek__grid i:global(.off) { transform: scaleX(.0001); }
+  .home-peek__grid span { background: var(--accent); transition: transform .5s; animation: peek-sparkle 8s ease-in-out infinite; }
+  @media (forced-colors: active) { .home-peek__grid span { display: none; } }
+  .home-peek__grid span:global(.off) { transform: scaleX(.0001); }
   @keyframes peek-sparkle { 0%, 100% { background-color: var(--accent); } 4% { background-color: #fff; } 10% { background-color: var(--accent); } }
-  @media (prefers-reduced-motion: reduce) { .home-peek__grid i { animation: none; transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .home-peek__grid span { animation: none; transition: none; } }
 
   // Tablet widths: the two halves get narrow, so trim their side padding
   @media (max-width: 61.99rem) {
