@@ -10,7 +10,7 @@ Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 ## [2.0.5] - Unreleased
 
 ### Added
-- [Profile] "How I work" and "Currently learning" tiles
+- [Profile] "How I work" and "Levelling up" tiles
 
 ### Changed
 - [Home] Improved the visual of the opening card
