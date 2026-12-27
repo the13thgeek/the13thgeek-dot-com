@@ -34,7 +34,7 @@ export const education: HistoryItem[] = [
 
 // Record<string, string[]>: an object whose keys are strings and whose values are lists of strings
 export const techSkills: Record<string, string[]> = {
-  'Frontend': ['React', 'Astro', 'TypeScript', 'JavaScript ES6+', 'Vite', 'SASS/SCSS', 'Figma/Adobe XD to production'],
+  'Frontend': ['React', 'Astro', 'TypeScript (working knowledge)', 'JavaScript ES6+', 'Vite', 'SASS/SCSS', 'Figma/Adobe XD to production'],
   'Backend & APIs': ['Node.js', 'Express', 'REST APIs', 'WebSocket (real-time)', 'MySQL/MariaDB', 'PHP', 'Twitch API & OAuth', 'Sanity & WordPress (CMS)'],
   'DevOps & workflows': ['Git', 'GitHub Actions', 'CI/CD', 'AI-assisted development (Claude, GitHub Copilot)', 'Fly.io', 'AWS', 'Agile/Scrum'],
   'Accessibility & UX': ['WCAG 2.1/2.2 AA auditing & remediation', 'Screen-reader testing', 'Information architecture', 'Legacy UX modernization'],
