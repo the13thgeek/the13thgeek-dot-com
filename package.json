@@ -1,7 +1,7 @@
 {
   "name": "the13thgeek-astro",
   "type": "module",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -11,7 +11,8 @@
     "download-images": "tsx scripts/download-images.ts",
     "generate-excerpts": "tsx scripts/generate-excerpts.ts",
     "migrate-sanity": "tsx scripts/migrate-sanity.ts",
-    "reading-time": "tsx scripts/reading-time.ts"
+    "reading-time": "tsx scripts/reading-time.ts",
+    "test:a11y": "playwright test"
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.5.0",
@@ -30,8 +31,10 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
     "@fontsource/doto": "^5.3.1",
     "@fontsource/raleway": "^5.3.1",
+    "@playwright/test": "^1.66.1",
     "@portabletext/types": "^2.0.15",
     "@resvg/resvg-js": "^2.6.2",
     "@sanity/client": "^7.12.0",

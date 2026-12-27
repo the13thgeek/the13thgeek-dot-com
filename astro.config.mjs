@@ -43,7 +43,7 @@ export default defineConfig({
   // then real width/height on every image. Fenced code (```js) is coloured by Shiki, built into Astro.
   markdown: {
     processor: satteri({ hastPlugins: [rehypeChatReplays, rehypeEmbeds, rehypeFigures, rehypeImageSizes] }),
-    shikiConfig: { theme: 'github-dark' },
+    shikiConfig: { theme: 'github-dark-default' },
   },
   base: '/',
   // Keep the built HTML formatted so View Source is readable (Astro squashes it onto a few

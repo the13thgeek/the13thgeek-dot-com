@@ -64,7 +64,7 @@ export default defineHastPlugin({
       if (video) {
         const name = title || `${video.provider} video`;
         ctx.replaceNode(node, h('div', { className: ['embed', 'embed--video'], dataPlayer: video.player, dataTitle: name }, [
-          h('a', { href, className: ['embed__play'], ariaLabel: `Play video: ${name}` }, [
+          h('a', { href, className: ['embed__play'] }, [
             playIcon(),
             h('span', { className: ['embed__title'] }, [text(name)]),
             h('span', { className: ['embed__note'] }, [text(`${video.provider} · loads when you press play`)]),
