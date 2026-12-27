@@ -10,6 +10,7 @@ Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 ## [2.0.5] - Unreleased
 
 ### Changed
+- [Home] Improved the visual of the opening card
 - [Global] Style cleanup: more colours and corners come from the design tokens, with fewer inline styles
 - [Global] Decorative shapes use `<span>` instead of `<i>`
 - [Global] Accessibility checks use all available CPU cores

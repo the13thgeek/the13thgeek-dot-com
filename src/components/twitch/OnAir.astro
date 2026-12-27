@@ -93,6 +93,8 @@ const mmss = (min: number) => `-${String(min).padStart(2, '0')}:00`;
   /* Emblem panel: takes whatever height the title leaves free, and the emblem crops evenly */
   .oa__pass { grid-template-rows: minmax(0, 1fr) auto auto; }
   .oa__art { position: relative; overflow: hidden; background: var(--accent); }
+  /* Use for Season key art; remove/disable ::before */
+  /* .oa__art { background: var(--accent) url(/assets/twitch/season-4.webp) center / cover no-repeat; } */
   .oa__art::before {
     content: ""; position: absolute; inset: 0;
     background: var(--light); opacity: .3;
