@@ -1,6 +1,20 @@
 import { defineCollection } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
+import type { Loader } from "astro/loaders";
+import { readFileSync, readdirSync } from "node:fs";
+
+// Astro keeps each finished page in a cache and only rebuilds it when its .md file changes.
+// Chat replays live in separate .json files, so count their text as part of every page's fingerprint.
+const REPLAYS = './src/data/chat-replays/';
+const replayText = () => readdirSync(REPLAYS).sort().map((file) => readFileSync(REPLAYS + file, 'utf8')).join('');
+const withReplays = (loader: Loader): Loader => ({
+  ...loader,
+  load: (ctx) => {
+    const replays = replayText();
+    return loader.load({ ...ctx, generateDigest: (data) => ctx.generateDigest(String(data) + replays) });
+  },
+})
 
 const fieldNotesCollection = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/field-notes' }),
@@ -56,7 +70,7 @@ const glanceTile = z.object({
 });
 
 const projectsCollection = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
+  loader: withReplays(glob({ pattern: '**/*.md', base: './src/content/projects' })),
   schema: z.object({
     title: z.string(),
     summary: z.string(),                                 // 1-2 sentences for cards and the page intro

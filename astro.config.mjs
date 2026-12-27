@@ -25,6 +25,12 @@ export default defineConfig({
         'astro:config:setup': ({ command, injectRoute }) => {
           if (command === 'dev') injectRoute({ pattern: '/dev/design-system', entrypoint: './src/dev/design-system.astro' });
         },
+        // Saving a chat replay (.json) refreshes the pages that show it
+        'astro:server:setup': ({ server, refreshContent }) => {
+          server.watcher.on('change', (file) => {
+            if (file.replaceAll('\\', '/').includes('/src/data/chat-replays/')) refreshContent?.({});
+          });
+        },
       },
     },
     // Writes sitemap-index.xml (+ sitemap-0.xml) at build time from every page Astro builds,
