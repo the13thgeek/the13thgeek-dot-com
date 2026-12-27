@@ -7,6 +7,18 @@ and version numbers follow the [release rules in the README](README.md#releases)
 
 Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 
+## [2.0.4] - 2026-12-26
+
+### Added
+- [Global] Automated a11y checks on every pull request
+
+### Fixed
+- [Global] Hero numbers are easier to read on phones
+- [Field Notes] Code comments are easier to read
+- [Field Notes] Video players have clearer labels for assistive tech
+- [Field Notes] Fixed `<FONT>` literal tag in the Web Unleashed 2019 post
+- [Field Notes] Fixed missing fallback image on the Tamagotchi Smart post
+
 ## [2.0.3] - 2026-12-26
 
 ### Changed
