@@ -76,7 +76,7 @@ const mmss = (min: number) => `-${String(min).padStart(2, '0')}:00`;
   .oa__grid { grid-auto-rows: auto; align-items: stretch; }
 
   /* Screen: latest snapshot with a halftone overlay */
-  .oa__screen { position: relative; padding: 0; overflow: hidden; background: #000; aspect-ratio: 16 / 9; min-height: 0; }
+  .oa__screen { position: relative; padding: 0; overflow: hidden; background: var(--chrome); aspect-ratio: 16 / 9; min-height: 0; }
   .oa__screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .oa__screen::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(0,0,0,.22) 1px, transparent 1.4px); background-size: 4px 4px; pointer-events: none; }
   .oa__tl { position: absolute; top: 20px; left: 20px; z-index: 1; }
@@ -94,7 +94,7 @@ const mmss = (min: number) => `-${String(min).padStart(2, '0')}:00`;
   .oa__k { font-size: .85rem; font-weight: 700; color: var(--deep); }
   .oa__title { font-size: 1.618rem; line-height: 1.15; margin: 0; overflow-wrap: anywhere; }
   .oa__game { display: flex; align-items: center; gap: 10px; }
-  .oa__game img { width: 34px; height: 46px; border-radius: 4px; object-fit: cover; flex: none; background: var(--light); }
+  .oa__game img { width: 34px; height: 46px; border-radius: var(--radius-chip); object-fit: cover; flex: none; background: var(--light); }
   .oa__game img[hidden] { display: none; }
   .oa__game .meta, .oa__stub .meta { display: block; }
   .oa__stub { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; height: var(--stub-h); box-sizing: border-box; align-content: center; }
@@ -112,7 +112,7 @@ const mmss = (min: number) => `-${String(min).padStart(2, '0')}:00`;
   .oa__snap { position: relative; display: block; width: 100%; color: #fff; background: none; border: 0; padding: 0; text-align: left; font: inherit; cursor: pointer; }
   .oa__snap::before { content: ""; position: absolute; left: 12px; top: -26px; width: 12px; height: 12px; border-radius: 50%; background: var(--deep); border: 2px solid var(--light); }
   .oa__snap[aria-pressed="true"]::before { background: var(--red); border-color: #fff; }
-  .oa__snap img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-md); background: #000; opacity: .75; transition: opacity .2s; }
+  .oa__snap img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-md); background: var(--chrome); opacity: .75; transition: opacity .2s; }
   .oa__snap:hover img, .oa__snap[aria-pressed="true"] img { opacity: 1; }
   .oa__snap[aria-pressed="true"] img { outline: 3px solid var(--accent); outline-offset: -3px; }
   .oa__snap:focus-visible { outline: 3px solid var(--light); outline-offset: 4px; border-radius: var(--radius-md); }

@@ -43,7 +43,7 @@ const num = () => ++n;
   {d.highlights && (
     <div class="tg-ticket s-6 r-2">
       {d.highlights.map((h, i) => (
-        <div class:list={['tg-ticket__half', i === 1 && 'tg-ticket__half--next']} style="justify-content:center">
+        <div class:list={['tg-ticket__half', i === 1 && 'tg-ticket__half--next']}>
           <span class="tg-ticket__dir">{h.label}</span>
           <span class="tg-ticket__title">{h.value}</span>
         </div>
@@ -102,6 +102,7 @@ const num = () => ++n;
   .pj-head :global(.pj-head__tag) { align-self: start; background: var(--surface); }
   .pj-head h1 { font-size: 3.2rem; letter-spacing: -1px; font-weight: 800; --num: 0.6; --lh: 1.05; }
   .pj-acts { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+  .pj-facts .tg-ticket__half { justify-content: center; }
 
   :global(.tg-section.pj-sec) { padding-bottom: 0; }
 

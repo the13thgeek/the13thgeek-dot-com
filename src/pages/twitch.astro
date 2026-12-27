@@ -51,7 +51,7 @@ const twitch = 'https://twitch.tv/the13thgeek';
 
   <div class="tg-container">
     <Section num={4} title="Popular clips" more={{ href: `${twitch}/clips?filter=clips&range=all`, label: 'more clips on Twitch' }}>
-      <div class="tg-bento tw-clips" data-clips style="grid-auto-rows:110px">
+      <div class="tg-bento tw-clips" data-clips>
         <div class="tg-tile tw-skel s-6 r-4"></div>
         {[1, 2, 3, 4].map(() => <div class="tg-tile tw-skel s-3 r-2"></div>)}
       </div>
@@ -157,6 +157,7 @@ const twitch = 'https://twitch.tv/the13thgeek';
   :global(.tw-vods .tg-card:hover .tg-card__title) { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; }
 
   /* Clips bento (built by the script) */
+  .tw-clips { grid-auto-rows: 110px; }
   .tw-clips :global(.tw-clip) { position: relative; text-decoration: none; overflow: hidden; }
   .tw-clips :global(.tw-clip > img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
   .tw-clips :global(.tw-clip:hover > img) { transform: scale(1.04); }
@@ -173,7 +174,7 @@ const twitch = 'https://twitch.tv/the13thgeek';
   /* 05 History band */
   .tw-story { margin-top: var(--space-4); }
   .tw-story .tg-band__inner { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--space-3); align-items: center; }
-  .tw-footage { position: relative; aspect-ratio: 16 / 10; border-radius: var(--radius-lg); overflow: hidden; background: #000; }
+  .tw-footage { position: relative; aspect-ratio: 16 / 10; border-radius: var(--radius-lg); overflow: hidden; background: var(--chrome); }
   .tw-footage video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .tw-pixel { position: absolute; inset: 0; z-index: 1; background: repeating-conic-gradient(#000 0 25%, transparent 0 100%) 0 0 / 3px 3px; opacity: .85; }
   .tw-pause { position: absolute; left: 14px; bottom: 14px; z-index: 2; width: 44px; height: 44px; border-radius: 50%; border: 2px solid #fff; background: rgba(0,0,0,.55); color: #fff; font: 800 .9rem/1 var(--font-sans); cursor: pointer; }
@@ -188,7 +189,7 @@ const twitch = 'https://twitch.tv/the13thgeek';
   .tw-line__rope path { fill: none; stroke: var(--deep); stroke-width: 2; vector-effect: non-scaling-stroke; }
   .tw-line__crew { list-style: none; margin: 0; padding: 0; position: absolute; inset: 24px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2); }
   .tw-line__crew li { position: relative; margin-top: var(--top); transform-origin: 50% 0; transform: rotate(var(--r)); justify-self: center; width: min(220px, 100%); }
-  .tw-peg { position: absolute; left: calc(50% - 10px); top: -14px; width: 20px; height: 36px; border-radius: 4px; background: var(--accent); z-index: 1; box-shadow: 0 2px 4px rgba(0,0,0,.2); }
+  .tw-peg { position: absolute; left: calc(50% - 10px); top: -14px; width: 20px; height: 36px; border-radius: var(--radius-chip); background: var(--accent); z-index: 1; box-shadow: 0 2px 4px rgba(0,0,0,.2); }
   .tw-pol { margin: 0; background: #fff; padding: 10px 10px 16px; border-radius: 6px; box-shadow: 0 6px 18px rgba(0,0,0,.14); }
   .tw-pol img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 3px; }
   .tw-pol b { display: block; margin-top: 10px; font-size: .95rem; text-align: center; overflow-wrap: anywhere; }
