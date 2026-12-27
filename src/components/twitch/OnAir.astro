@@ -119,7 +119,7 @@ const mmss = (min: number) => `-${String(min).padStart(2, '0')}:00`;
   .oa__t { display: flex; gap: 8px; align-items: baseline; margin-top: 8px; font-size: .85rem; }
   .oa__t .dot { color: var(--light); font-size: 1rem; }
 
-  @media (prefers-reduced-motion: reduce) { .oa__pill i { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .oa__pill span { animation: none; } }
   @media (max-width: 63.99rem) {
     .oa__screen, .oa__side { grid-column: 1 / -1; }
     .oa__side { flex-direction: row; }

@@ -86,7 +86,7 @@ const twitch = 'https://twitch.tv/the13thgeek';
         <ul class="tw-line__crew">
           {crew.map((c, i) => (
             <li style={`--r:${c.r}deg;--top:${c.top}px;--i:${i}`}>
-              <i class="tw-peg" aria-hidden="true"></i>
+              <span class="tw-peg" aria-hidden="true"></span>
               <figure class="tw-pol">
                 <img src={`/assets/twitch/crew/${c.img}.webp`} alt="" width="200" height="200" loading="lazy" />
                 <figcaption><b>@{c.handle}</b><span>{c.role}</span></figcaption>
