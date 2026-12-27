@@ -9,6 +9,9 @@ Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 
 ## [2.0.5] - Unreleased
 
+### Added
+- [Profile] "How I work" and "Currently learning" tiles
+
 ### Changed
 - [Home] Improved the visual of the opening card
 - [Global] Style cleanup: more colours and corners come from the design tokens, with fewer inline styles
