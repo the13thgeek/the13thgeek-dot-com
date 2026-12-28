@@ -127,16 +127,28 @@ caseStudy:
 
 Power Morphicon is the big Power Rangers and [tokusatsu](term:tokusatsu) convention, every two years in Pasadena, and I've been attending since 2018. The official site was kept up to date, but the schedule itself was a column of JPEG images, one per room and day, and the photo ops lived in an embedded PDF viewer that didn't always load on phones.
 
-That meant pinch, zoom and pan across a dozen images to answer "when is that panel?". Font sizes changed from table to table, find-on-page couldn't see any of it, and a screen reader got nothing at all. Everyone in my group chat had the same complaint.
+That meant pinch, zoom and pan across a dozen images to answer "when is that panel?". Font sizes changed from table to table, find-on-page couldn't see any of it, and a screen reader got nothing at all.
 
 <figure class="shot">
   <img src="/assets/field-notes/morphin-the-codebase-vol-1-01.webp" width="1280" height="720" loading="lazy" alt="The official PMC 2024 panels page on desktop and on a phone: stacked JPEG timetables, one per room and day, with tiny text on the phone">
   <figcaption><b>The starting point.</b> PMC 2024's panels page on desktop and on a phone. Every room and day is a separate image.</figcaption>
 </figure>
 
+Everyone in my Ranger group chat had the same complaint. I got some of them to help do "human OCR" on a few schedules as I struggled to make out the text. One friend even tried to display it on their TV and even they couldn't read it easily.
+
+<figure class="shot">
+  <img src="/assets/projects/pmc-schedule-zoom.webp" width="1200" height="675" loading="lazy" alt="The official Saturday schedule for Panel Room A, with the Johnny Yong Bosch and Jason Narvy panel enlarged: its description is set in far smaller type than its title">
+  <figcaption><b>Same table, different font sizes.</b> The longer the description, the smaller the type becomes to fit its cell.</figcaption>
+</figure>
+
 ### Four hours, the Monday before the con
 
-I had just learned React, so I built the smallest thing that could help: a React and Vite app that reads two JSON files, one for panels and one for photo ops, and filters them as you type. The code took a fraction of the four hours. Most of it went into typing every row of the official images into JSON.
+I had just learned React, so I built the smallest thing that could help: a React and Vite app that reads two JSON files, one for panels and one for photo ops, and filters them as users type. I informed my Ranger group chat about this idea and initially mentioned that I could get it done _within an hour or two_. Within a few minutes I had a basic search working. The rest of the four hours went mostly into typing every row of the official images into JSON.
+
+<figure class="shot">
+  <img src="/assets/projects/pmc-build-day.webp" width="1200" height="675" loading="lazy" alt="Two early versions of the Planner: a plain table filtered by the word Johnny, and the same table restyled in red and black">
+  <figcaption><b>Build day.</b> The first working search prototype, and the restyled table 14 minutes later.</figcaption>
+</figure>
 
 The whole launch was one post on X, on August 19, 2024. For a niche fandom and a small account, it travelled by word of mouth: 1.8K views, and friends told me they used it all weekend. People even started messaging me when the official schedule changed, so I could update mine.
 
