@@ -284,6 +284,85 @@
     }
    ],
    "publish": "/assets/projects/pmc-json.webp"
+  },
+  {
+   "_note": "The official Saturday schedule with the Johnny Yong Bosch and Jason Narvy row enlarged: the description is set far smaller than the rest of the table.",
+   "name": "schedule-zoom",
+   "outputs": [
+    "figure-wide"
+   ],
+   "background": "light",
+   "layers": [
+    {
+     "src": "../sources/pmc-planner/official-schedule-2024.png",
+     "type": "detail",
+     "anchor": "t",
+     "x": 0.5,
+     "y": 0.05,
+     "w": 0.86,
+     "crop": [
+      25,
+      72,
+      1339,
+      789
+     ]
+    },
+    {
+     "src": "../sources/pmc-planner/official-schedule-2024.png",
+     "type": "detail",
+     "crop": [
+      304,
+      670,
+      520,
+      86
+     ],
+     "w": 0.62,
+     "border": "accent",
+     "zoom_from": {
+      "layer": 0,
+      "rect": [
+       304,
+       670,
+       520,
+       86
+      ]
+     }
+    }
+   ],
+   "_site": "Story figure.shot in 'A schedule you couldn't search'",
+   "publish": "/assets/projects/pmc-schedule-zoom.webp"
+  },
+  {
+   "_note": "Build day, Aug 19 2024: the first working search (1:48 PM), then the red and black table (2:02 PM, cropped from a Discord screenshot).",
+   "name": "build-day",
+   "outputs": [
+    "figure-wide"
+   ],
+   "background": "light",
+   "layers": [
+    {
+     "src": "../sources/pmc-planner/v1-prototype.png",
+     "type": "detail",
+     "anchor": "tl",
+     "x": 0.05,
+     "y": 0.05,
+     "w": 0.72,
+     "shadow": "card"
+    },
+    {
+     "src": "../sources/pmc-planner/v1-design-update.png",
+     "type": "detail",
+     "anchor": "br",
+     "x": 0.95,
+     "y": 0.93,
+     "w": 0.5,
+     "shadow": "overlap",
+     "border": "#8a8a8a",
+     "border_width": 2
+    }
+   ],
+   "_site": "Story figure.shot in 'Four hours, the Monday before the con'",
+   "publish": "/assets/projects/pmc-build-day.webp"
   }
  ]
 }
