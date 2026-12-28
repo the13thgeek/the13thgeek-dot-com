@@ -3,6 +3,7 @@ title: "Lost Chronicles: Meeting Pink Five!"
 excerpt: "As a kid growing up, I've always watched those superhero TV series from Japan as they were popular in Southeast Asia as local channels would pick them up and…"
 readingTime: 5
 pubDate: 2019-08-30T02:13:34.000Z
+originalDate: 2018-03-25
 author: "the13thgeek"
 categories: ["Lost Chronicles"]
 tags: ["japan", "super-sentai", "travel"]
@@ -48,7 +49,3 @@ The shop started becoming busier due to the influx of more people, so I thought 
 Before I left the shop I thanked her again and she responded "see you again soon" in English. :D
 
 Overall, the mission is a success! I got to meet one of my childhood superheroes and had a good conversation and a souvenir photo and autograph! I'm a happy camper that day.
-
-> _"Lost Chronicles" are memories of past adventures itching to be recorded down in history._
-
-_Original Date: March 25, 2018_

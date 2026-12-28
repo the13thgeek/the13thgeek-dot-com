@@ -7,6 +7,30 @@ and version numbers follow the [release rules in the README](README.md#releases)
 
 Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 
+## [2.0.5] - 2026-12-27
+
+### Added
+- [Profile] "How I work" and "Levelling up" tiles
+- [Field Notes] Lost Chronicles entries can end with a "Commentary track" reflection, starting with EdgeWalk
+- [Field Notes] Lost Chronicles entries show their original date
+
+### Changed
+- [Home] Improved the visual of the opening card
+- [Global] Style cleanup: more colours and corners come from the design tokens, with fewer inline styles
+- [Global] Decorative shapes use `<span>` instead of `<i>`
+- [Global] Accessibility checks use all available CPU cores
+- [Accessibility] The statement now mentions the automatic checks
+- [Projects] Expanded the reflections on the 300 Main kiosk page
+- [Twitch] The live ticket has a "13th" emblem that fits itself around the title
+
+### Fixed
+- [Projects] Typo fixes on the 300 Main kiosk page
+- [Field Notes] Removed a leftover image label from the Tamagotchi Smart excerpt
+- [Twitch] The stream image no longer slides under the ticket when the title is long
+
+### Removed
+- [Global] Unused React packages
+
 ## [2.0.4] - 2026-12-26
 
 ### Added

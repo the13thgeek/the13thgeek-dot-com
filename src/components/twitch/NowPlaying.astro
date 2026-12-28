@@ -52,7 +52,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
 
   <div class="np__ctrl">
     <div class="np__dots">
-      {slides.map((g, i) => <button type="button" class="np__dot" aria-label={`Show ${g.game_title}`} data-np-dot={i}><i></i></button>)}
+      {slides.map((g, i) => <button type="button" class="np__dot" aria-label={`Show ${g.game_title}`} data-np-dot={i}><span></span></button>)}
     </div>
     <button type="button" class="np__pause" data-np-pause aria-label="Pause slideshow"><span aria-hidden="true">II</span></button>
   </div>
@@ -135,7 +135,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
   .np__counter small { font-size: 1rem; opacity: .75; }
 
   .np__stage { overflow: visible; }
-  .np__slide { width: min(var(--np-slide), calc(100vw - 80px)); aspect-ratio: 1120 / 520; border-radius: var(--radius-lg); overflow: hidden; position: relative; background: #000; color: #fff; transition: opacity .3s, transform .3s; }
+  .np__slide { width: min(var(--np-slide), calc(100vw - 80px)); aspect-ratio: 1120 / 520; border-radius: var(--radius-lg); overflow: hidden; position: relative; background: var(--chrome); color: #fff; transition: opacity .3s, transform .3s; }
   .np__slide:not(.swiper-slide-active) { opacity: .45; transform: scale(.96); }
   .np__slide[inert] .np__body { display: none; }
   .np__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -163,13 +163,13 @@ const pad = (n: number) => String(n).padStart(2, '0');
   .np__dots { display: flex; align-items: center; }
   /* 44px hit area, small visible pill inside */
   .np__dot { width: 24px; height: 44px; border: 0; background: none; padding: 0; display: grid; place-items: center; cursor: pointer; }
-  .np__dot i { display: block; width: 8px; height: 8px; border-radius: var(--radius-pill); background: var(--ink-muted); opacity: .5; transition: width .3s; position: relative; overflow: hidden; }
-  @media (forced-colors: active) { .np__dot i { background: CanvasText; } }
+  .np__dot span { display: block; width: 8px; height: 8px; border-radius: var(--radius-pill); background: var(--ink-muted); opacity: .5; transition: width .3s; position: relative; overflow: hidden; }
+  @media (forced-colors: active) { .np__dot span { background: CanvasText; } }
   .np__dot[aria-current="true"] { width: 56px; }
-  .np__dot[aria-current="true"] i { width: 44px; opacity: 1; background: var(--line); }
-  .np__dot[aria-current="true"] i::after { content: ""; position: absolute; inset: 0; background: var(--accent); transform-origin: left; transform: scaleX(var(--np-progress, 0)); }
-  @media (forced-colors: active) { .np__dot[aria-current="true"] i::after { background: Highlight; } }
-  .np.is-paused .np__dot[aria-current="true"] i::after { transform: scaleX(1); }
+  .np__dot[aria-current="true"] span { width: 44px; opacity: 1; background: var(--line); }
+  .np__dot[aria-current="true"] span::after { content: ""; position: absolute; inset: 0; background: var(--accent); transform-origin: left; transform: scaleX(var(--np-progress, 0)); }
+  @media (forced-colors: active) { .np__dot[aria-current="true"] span::after { background: Highlight; } }
+  .np.is-paused .np__dot[aria-current="true"] span::after { transform: scaleX(1); }
   .np__pause { width: 44px; height: 44px; border-radius: var(--radius-pill); border: 0; background: var(--surface-sunken); color: var(--ink); font: 700 .8rem/1 var(--font-sans); cursor: pointer; }
 
   @media (prefers-reduced-motion: reduce) {

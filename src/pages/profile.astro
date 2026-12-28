@@ -57,9 +57,9 @@ const irlTabs = [
       <div class="tg-bento tg-bento--auto">
         <article class="tg-tile s-8 pf-intro">
           <div class="tg-prose">
-            <p>With 15+ years in web development, I've partnered with design agencies, consultants and organizations to redesign websites, modernize legacy platforms and build interactive digital experiences. These days I focus on frontend architecture, accessibility and legacy modernization. Most recently, I fixed 300+ WCAG 2.2 AA issues across a 200+ page SaaS site using automated scans and screen-reader testing. I still love bridging the gap between design and development: turning polished mockups into fast, accessible and maintainable websites.</p>
-            <p>Outside work, I build for the communities I'm in: <a href="/projects/the-mainframe/">a loyalty platform</a> and <a href="/projects/anniversary-events/">a yearly faction game</a> for my Twitch chat, and <a href="/projects/pmc-planner/">a convention schedule</a> that 440 Power Morphicon fans used in one week.</p>
-            <p>My toolkit has grown well beyond PHP and WordPress, now spanning React, Astro, Node.js, REST APIs, headless CMSs, and whatever new technology catches my curiosity.</p>
+            <p>With 15+ years in web development, I've partnered with design agencies, consultants and organizations to redesign websites, modernize legacy platforms and build interactive digital experiences. These days I focus on frontend architecture, accessibility and legacy modernization. I still love bridging the gap between design and development: turning polished mockups into fast, maintainable websites.</p>
+            <p>Outside work, I build for the communities I'm in: <a href="/projects/the-mainframe/">a loyalty platform</a> and <a href="/projects/anniversary-events/">a yearly faction game</a> for my Twitch chat, and <a href="/projects/pmc-planner/">a convention schedule</a> that over 400 Power Morphicon fans used in one week.</p>               
+            <p>My toolkit has grown well beyond PHP and WordPress, now spanning React, Astro, TypeScript, Node.js, WebSockets, MySQL, headless CMSs, and whatever new technology catches my curiosity.</p>
             <p>I like video games too, though nothing makes me question my life choices more than a blue shell in Mario Kart. I insist I'm allergic to them, yet they somehow always manage to find me.</p>
             <p>Away from the IDE window, I stream on Twitch, travel, photograph action figures, cosplay at comic conventions, and slowly but surely learn Japanese. More on that in I.R.L. below.</p>
           </div>
@@ -67,8 +67,28 @@ const irlTabs = [
         <aside class="tg-tile tg-tile--deep s-4 pf-motto">
           <p class="h3">Great Web development is equal parts engineering, design, and empathy.</p>
           <p class="pf-motto__sub">Every project is a puzzle with real people on the other side of the screen.</p>
+          <p class="pf-bubble">Web dev is the art of trying to please everyone.</p>
           <img class="pf-lurk" src="/assets/about/geek-lurk.webp" alt="" width="200" height="200" loading="lazy" />
         </aside>
+        <div class="tg-tile tg-tile--light s-4 pf-learn">
+          <h3 class="h3">Levelling up</h3>
+          <ul class="tg-tags pf-tags">
+            <li class="tg-tag tg-tag--outline">Automated & unit testing</li>
+            <li class="tg-tag tg-tag--outline">Docker</li>
+            <li class="tg-tag tg-tag--outline">TypeScript</li>
+            <li class="tg-tag tg-tag--outline">React</li>
+            <li class="tg-tag tg-tag--outline">Node.js</li>
+            <li class="tg-tag tg-tag--outline">Japanese (JLPT N4)</li>
+          </ul>
+        </div>
+        <div class="tg-tile s-8 pf-how">
+          <h3 class="h3">How I work</h3>
+          <ul class="pf-how__list">
+            <li><b>I build what's missing</b> If there's a task or process that could be streamlined, I try to build a tool for it. <a href="/projects/the-mainframe/">theMainframe</a> is a good example.</li>
+            <li><b>Light on bandwidth</b> Not everyone has gigabit connectivity or a flashy new device, so I keep pages lightweight and quick to load.</li>
+            <li><b>Accessibility built in</b> I aim to make every project accessible <a href="/accessibility/">from the ground up</a>.</li>
+          </ul>
+        </div>
       </div>
     </Section>
 
@@ -239,6 +259,16 @@ const irlTabs = [
   .pf-motto .h3 { color: #fff; }
   .pf-motto__sub { margin-top: 10px; max-width: 22ch; }
   .pf-lurk { position: absolute; right: 16px; bottom: 0; width: 120px; height: auto; }
+  /* The lurking geek's side comment, as a speech bubble */
+  .pf-bubble { position: relative; margin-top: auto; padding: 14px 18px; background: var(--light); color: var(--ink); border-radius: var(--radius-md); font-weight: 700; line-height: 1.35; }
+  .pf-bubble::after { content: ""; position: absolute; right: 56px; top: 100%; border: 12px solid transparent; border-top-color: var(--light); border-bottom: 0; }
+
+  /* TL;DR, second row: Currently learning + How I work */
+  .pf-learn .tg-tags { margin-top: var(--space-1); }
+  .pf-how__list { list-style: none; margin: var(--space-1) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-2); line-height: 1.5; }
+  .pf-how__list b { display: block; margin-bottom: 4px; }
+  .pf-how a { color: var(--deep); text-decoration: underline 2px var(--accent); text-underline-offset: 4px; }
+  @media (max-width: 61.99rem) { .pf-how__list { grid-template-columns: 1fr; gap: var(--space-1); } }
 
   .pf-col { display: flex; flex-direction: column; gap: 16px; }
   .pf-tags { margin-top: 8px; }

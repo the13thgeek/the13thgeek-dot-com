@@ -87,5 +87,3 @@ Japan has always been known for their cherry blossoms - they look amazing in pho
 I won't be going back until 2021 as I'm planning to avoid the Olympics crowd but I think I will check out Japan's autumn season next!
 
 All photos were taken by yours truly using my Galaxy S7 edge phone that I had with me at the time.
-
-> "Lost Chronicles" are memories of past adventures itching to be recorded down in history.

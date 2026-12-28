@@ -1,8 +1,9 @@
 ---
 title: "Lost Chronicles: EdgeWalk"
 excerpt: "Acrophobia Warning! This is the single craziest thing I've done in my life so far - doing the CN Tower EdgeWalk! EdgeWalk is CN Tower’s most thrilling…"
-readingTime: 3
+readingTime: 4
 pubDate: 2019-08-18T20:44:51.000Z
+originalDate: 2013-08-04
 author: "the13thgeek"
 categories: ["Lost Chronicles"]
 tags: ["adventures", "toronto", "travel"]
@@ -41,6 +42,16 @@ The whole thing took about an hour. Sadly not all of the activities we did up th
 
 I'd recommend this activity for adrenaline junkies or for anyone trying to conquer their fear of heights. Toronto looks beautiful from up there!
 
-> _"Lost Chronicles" are memories of past adventures itching to be recorded down in history._
+<section class="fn-commentary">
 
-_Original Date: August 4, 2013_
+## 2026: Thirteen Years Later
+
+The day I did this EdgeWalk activity was actually the day I told myself I'd move here someday.  This is the craziest thing I've ever done so far!
+
+I'm happy to report back to my 2013 self that I eventually was able to relocate here in 2022. Up to this day I'm still looking up at the CN Tower in awe.
+
+Fun fact: when I was laid off in 2024, I tried applying for an EdgeWalk Guide position. Not only because I did and enjoyed the EdgeWalk and would love to be on the other side, it could be my foot in the door for Canada Lands Company. I got a call back after a few weeks to come in for an in-person interview. There were at least 25 people in the first round. We did some activities each round, and the number dwindled. I made it to the final round where it was a panel interview with 3 staff members. I felt good about it, but another few weeks later I got a rejection email. Oh well. 😅 I can always try again another time.
+
+I'm actually thinking of doing the EdgeWalk again now. Back in 2013 we got digital copies of these photos and a DVD --- but that means my only video evidence of this was in 480p! And the city has changed so much since then. I could've sworn the number of skyscrapers has almost doubled. I've been trying to get friends to do it with me (in the video above, I was the only outsider, they're all a single tourist friend group) but because it's not exactly a cheap itinerary, I haven't gotten lucky yet. But I will!
+
+</section>

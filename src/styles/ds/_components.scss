@@ -189,7 +189,7 @@ a.tg-ticket__half:focus-visible { outline-offset: -6px; border-radius: var(--rad
 .tg-prose figure { margin: 1.6em 0; }
 .tg-prose figure img { display: block; width: 100%; }
 .tg-prose figcaption { margin-top: 8px; font-size: .9rem; line-height: 1.5; color: var(--ink-muted); }
-.tg-prose pre { margin: 1.4em 0; padding: var(--space-2); border-radius: var(--radius-md); background: var(--chrome, #1d1d1f); color: #f4f4f4; font-size: .9rem; line-height: 1.6; overflow-x: auto; tab-size: 2; }
+.tg-prose pre { margin: 1.4em 0; padding: var(--space-2); border-radius: var(--radius-md); background: var(--chrome); color: #f4f4f4; font-size: .9rem; line-height: 1.6; overflow-x: auto; tab-size: 2; }
 .tg-prose pre code { background: none; padding: 0; color: inherit; font-size: inherit; }
 .tg-prose pre[data-lang]::before { content: attr(data-lang); display: block; margin-bottom: 8px; font: 700 .75rem/1 var(--font-sans); letter-spacing: 1px; text-transform: uppercase; color: var(--light); opacity: .8; }
 .tg-prose ol { list-style: none; counter-reset: step; padding-left: 0; }
@@ -199,7 +199,7 @@ a.tg-ticket__half:focus-visible { outline-offset: -6px; border-radius: var(--rad
 .tg-prose kbd { font: 600 .85em/1 var(--font-sans); padding: 3px 7px; border: 1px solid var(--line); border-bottom-width: 3px; border-radius: var(--radius-chip); background: var(--surface); }
 /* Post images: every image is a <figure> (rehype-figures.ts); its title becomes the caption */
 .tg-prose figure img, .tg-prose figure video { height: auto; border-radius: var(--radius-md); }
-.tg-prose figure video { display: block; width: 100%; background: var(--chrome, #000); }
+.tg-prose figure video { display: block; width: 100%; background: var(--chrome); }
 
 /* Gallery: a list of only images. Square-ish tiles, ~3 across in the 68ch column, 2 on phones */
 .tg-prose .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(180px, 40%), 1fr)); gap: 10px; margin: 1.6em 0; }
@@ -211,7 +211,7 @@ a.tg-ticket__half:focus-visible { outline-offset: -6px; border-radius: var(--rad
 .tg-prose .gallery__zoom:hover img { filter: brightness(1.08); }
 
 /* Gallery zoom (scripts/field-notes-media.ts). Lives on <body>, so not inside .tg-prose */
-.lightbox { max-width: min(96vw, 1400px); max-height: 96vh; padding: var(--space-1); border: 0; border-radius: var(--radius-md); background: var(--chrome, #000); color: #f4f4f4; }
+.lightbox { max-width: min(96vw, 1400px); max-height: 96vh; padding: var(--space-1); border: 0; border-radius: var(--radius-md); background: var(--chrome); color: #f4f4f4; }
 .lightbox::backdrop { background: rgba(0, 0, 0, .8); }
 .lightbox figure { margin: 0; }
 .lightbox img { display: block; max-width: 100%; max-height: calc(96vh - 7rem); width: auto; height: auto; margin: 0 auto; border-radius: var(--radius-md); }
@@ -219,7 +219,7 @@ a.tg-ticket__half:focus-visible { outline-offset: -6px; border-radius: var(--rad
 .lightbox__close { display: flex; margin: 0 0 8px auto; padding: 10px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .12); color: #fff; cursor: pointer; }
 .lightbox__close svg { fill: currentColor; }
 .tg-prose .cap { margin-top: 8px; font-size: .9rem; color: var(--ink-muted); }
-.tg-prose .embed { aspect-ratio: 16/9; border-radius: var(--radius-md); overflow: hidden; background: var(--chrome, #000); }
+.tg-prose .embed { aspect-ratio: 16/9; border-radius: var(--radius-md); overflow: hidden; background: var(--chrome); }
 .tg-prose .embed .ph { height: 100%; display: grid; place-items: center; color: #ddd; font-weight: 600; }
 /* Click-to-load video (rehype-embeds.ts): a dark tile until someone presses play */
 .tg-prose .embed--video { margin: 1.6em 0; }
@@ -274,7 +274,7 @@ a.tg-ticket__half:focus-visible { outline-offset: -6px; border-radius: var(--rad
 .tg-tile:hover > .tg-emote--peek{transform:translateY(0)}
 @media (prefers-reduced-motion:reduce){.tg-emote--peek{transition:none}}
 @media (max-width:760px){.tg-emote--peek{--emote-size:96px;right:16px}}
-.tg-toast{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;margin:12px 0 0;padding:6px 14px 6px 6px;border-radius:var(--radius-pill,999px);background:var(--ink,#111);color:#fff;font-weight:700;font-size:.9rem}
+.tg-toast{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;margin:12px 0 0;padding:6px 14px 6px 6px;border-radius:var(--radius-pill);background:var(--ink);color:#fff;font-weight:700;font-size:.9rem}
 .tg-toast .tg-emote{width:32px}
 
 /* Logo: exact paths from the brand SVG, coloured by tokens */

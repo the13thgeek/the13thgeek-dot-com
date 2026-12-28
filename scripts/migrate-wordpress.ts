@@ -13,7 +13,7 @@ const turndownService = new TurndownService({
 turndownService.addRule('youtube', {
   filter: (node) => {
     return node.nodeName === 'IFRAME' && 
-           node.getAttribute('src')?.includes('youtube.com');
+           node.getAttribute('src')?.includes('youtube.com') === true;
   },
   replacement: (content, node: any) => {
     const src = node.getAttribute('src');
