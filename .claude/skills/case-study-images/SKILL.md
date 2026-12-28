@@ -194,7 +194,9 @@ is a composite with two `layers`, placed diagonally.
 - Keep both **flat**. A small `rotate` on a text layer (chat, code) softens
   the text when it is rasterised; tilt it in CSS if it needs a tilt.
 - Background `light` (or `deep` for dark UIs); automatic shadows separate
-  the two layers.
+  the two layers. Two dark screens with the same background need more: give the
+  front layer `"shadow": "overlap"` and a thin grey `border` (`#8a8a8a`, 2px), as
+  in `build-day` (`pmc-planner.json`).
 - If the caption has to refer to each layer, add numbered badges (1, 2) as
   pointers. Numbers are allowed in the image; words are not.
 
@@ -266,7 +268,7 @@ Composite: `layers` instead of `src`. Each layer takes the asset fields plus
 `x`, `y` (fractions of the canvas), `anchor` (`tl` `t` `tr` `l` `c` `r` `bl`
 `b` `br`), `w` (fraction of width) or `w_h` (fraction of height), `h`, `dx`,
 `dy` (multiples of the layer's own size), `min_x`, `rotate`, `border`,
-`shadow` (`card` | `soft` | `figure` | false; default automatic),
+`shadow` (`card` | `soft` | `overlap` | `figure` | false; default automatic),
 `zoom_from` `{layer, rect}` (zoom callouts only; leave it out for an overlap pair), and `at` `{output: {…overrides}}` per output size.
 
 ## Site ideas (recipes the site can't show yet)

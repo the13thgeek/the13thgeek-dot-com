@@ -346,7 +346,8 @@
      "anchor": "tl",
      "x": 0.05,
      "y": 0.05,
-     "w": 0.72
+     "w": 0.72,
+     "shadow": "card"
     },
     {
      "src": "../sources/pmc-planner/v1-design-update.png",
@@ -354,7 +355,10 @@
      "anchor": "br",
      "x": 0.95,
      "y": 0.93,
-     "w": 0.5
+     "w": 0.5,
+     "shadow": "overlap",
+     "border": "#8a8a8a",
+     "border_width": 2
     }
    ],
    "_site": "Story figure.shot in 'Four hours, the Monday before the con'",
