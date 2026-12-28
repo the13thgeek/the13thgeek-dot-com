@@ -12,7 +12,7 @@ Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 ### Changed
 - [Home] Added tags and stack information for Projects
 - [Projects] Various copy updates
-- [Twitch] Updated theMainframe rankings tile to show avatars and custom titles
+- [Twitch] Updated theMainframe rankings tile to show avatars and titles
 
 ## [2.0.5] - 2026-12-27
 
