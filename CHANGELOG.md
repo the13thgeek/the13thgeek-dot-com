@@ -11,6 +11,8 @@ Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 
 ### Added
 - [Profile] "How I work" and "Levelling up" tiles
+- [Field Notes] Lost Chronicles entries can end with a "Commentary track" reflection, starting with EdgeWalk
+- [Field Notes] Lost Chronicles entries show their original date
 
 ### Changed
 - [Home] Improved the visual of the opening card

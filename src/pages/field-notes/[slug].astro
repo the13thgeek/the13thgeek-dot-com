@@ -161,8 +161,8 @@ const shares = [
 
   /* Reflection at the end of a Lost Chronicles repost: today's me talking over the old post, like a DVD commentary track */
   .fn-body__main :global(.fn-commentary) { position: relative; margin: 112px 0 var(--space-3); padding: var(--space-3); border-radius: var(--radius-lg); background: var(--chrome); color: var(--on-chrome); display: flex; flex-direction: column; gap: var(--space-1); }
-  /* .fn-body__main :global(.fn-commentary p) { margin-bottom: 1rem; }
-  .fn-body__main :global(.fn-commentary p:last-child) { margin-bottom: 0; } */
+  .fn-body__main :global(.fn-commentary :is(h2, h3)) { color: #fff; }
+  .fn-body__main :global(.fn-commentary a) { color: var(--light); }  
   .fn-body__main :global(.fn-commentary::before) { content: "Commentary track"; display: block; font-family: var(--font-dot); font-weight: 800; color: var(--light); }
   .fn-body__main :global(.fn-commentary::after) { content: ""; position: absolute; right: var(--space-3); bottom: 100%; width: 96px; height: 96px; background: url(/assets/about/geek-lurk.webp) bottom / contain no-repeat; }
   .fn-body__main :global(.fn-commentary > h2) { margin-top: 0; margin-bottom: 1rem; }

@@ -49,5 +49,3 @@ The shop started becoming busier due to the influx of more people, so I thought 
 Before I left the shop I thanked her again and she responded "see you again soon" in English. :D
 
 Overall, the mission is a success! I got to meet one of my childhood superheroes and had a good conversation and a souvenir photo and autograph! I'm a happy camper that day.
-
-_Original Date: March 25, 2018_
