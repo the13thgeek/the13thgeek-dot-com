@@ -48,6 +48,7 @@ export interface RankItem {
   sysname: string;                   // equipped nameplate = file name in /assets/twitch/nameplates/
   active_nameplate: string;          // nameplate's display name
   equipped_title?: string | null;    // custom titles aren't in theMainframe yet; shown when they arrive
+  title?: string | null;             // current level title (will be decommissioned once equipped_title is ready)
 }
 
 type MockMode = 'live' | 'offline';
@@ -123,9 +124,9 @@ export async function getClips(): Promise<Clip[]> {
   return real ?? [];
 }
 
-/** Top 3 by EXP. [] = theCloud answered but nobody was active this past month; null = theCloud unreachable. */
+/** Top 4 by EXP. [] = theCloud answered but nobody was active this past month; null = theCloud unreachable. */
 export async function getRanking(): Promise<RankItem[] | null> {
-  const real = await cloudGet<RankItem[]>('/ranking?type=exp&limit=3');
+  const real = await cloudGet<RankItem[]>('/ranking?type=exp&limit=4');
   if (real === null && mockMode()) return (await mock()).ranking;
   return real;
 }

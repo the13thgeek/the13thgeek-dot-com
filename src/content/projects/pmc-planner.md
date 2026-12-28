@@ -1,6 +1,6 @@
 ---
 title: PMC Planner
-summary: "A searchable, phone-first schedule for Power Morphicon. It replaced a wall of JPEG timetables with panels, photo ops and guests you can actually search."
+summary: "A searchable, phone-first schedule for Power Morphicon (PMC). It replaced a wall of JPEG timetables with panels, photo ops and guests that users can actually search."
 type: wip
 layout: caseStudy
 order: 2
@@ -20,7 +20,7 @@ caseStudy:
   tagline: A searchable convention schedule, built because the official one was a stack of JPEGs.
   ticket:
     - { label: Role, value: "Solo: design, front end, data entry, CMS" }
-    - { label: Timeline, value: "Aug 2024 to now" }
+    - { label: Timeline, value: "Aug 2024 to present" }
     - { label: Used at, value: "PMC 2024 and PMC 2026" }
     - { label: Runs on, value: "GitHub Pages, Sanity" }
 
@@ -34,7 +34,7 @@ caseStudy:
         alt: "A few lines of the hand-typed v1 JSON: room, time and panel for MMPR Once & Always"
       variant: light
       body: "The Monday before PMC 2024. Most of that time was typing the schedule into JSON by hand, straight off the official images."
-    - title: Search it, filter it, on your phone.
+    - title: A more intuitive and accessible PMC schedule.
       kicker: PMC 2026
       variant: deep
       span: 6
@@ -56,23 +56,23 @@ caseStudy:
       big: "89%"
       icon: device-mobile
       variant: light
-      body: "392 of 440. The convention floor is where people check it, so phones came first."
-    - title: photo ops in one list
+      body: "392 of 440. People mostly checked convention activity directly from the floor."
+    - title: photo ops in PMC 2026
       big: "155"
       icon: camera
       rows: 3
       body: "Solo, in-costume and group sessions, each with its days, times and price."
-    - title: Every guest, connected
+    - title: Guest pages that stay updated
       kicker: Sanity
       span: 6
       rows: 3
-      body: "139 guests for 2026. Panels and photo ops point at the guest they feature, so a guest's page builds itself from the schedule."
+      body: "PMC had 139 guests for 2026. Panels and photo ops point at the guest they feature, so a guest's page builds itself from the schedule."
     - title: Recommended by the con
       kicker: "@officialpowermorphicon"
       icon: trophy
       variant: light
       rows: 3
-      body: "The official account told attendees to use it, in an Instagram Story."
+      body: "The official account encouraged attendees to use it, right on its Instagram Story."
 
   architecture:
     intro: "Version 1 was a quick fix: data typed into JSON, rebuilt and redeployed for every change. Version 2 moved the schedule into Sanity, so updates go live without touching the code."
@@ -120,10 +120,10 @@ caseStudy:
 
   upNext:
     title: PMC 2028, a planner that plans
-    body: "Next is the part the name promises: save the panels and photo ops you want, get a warning when two overlap, and add your weekend to your calendar."
+    body: "Next is the part the name promises: bookmark the panels and photo ops attendees would be interested in, get a notification when two overlap, and add their itinerary to their calendars."
 ---
 
-### A schedule you couldn't search
+### An unsearchable schedule
 
 Power Morphicon is the big Power Rangers and [tokusatsu](term:tokusatsu) convention, every two years in Pasadena, and I've been attending since 2018. The official site was kept up to date, but the schedule itself was a column of JPEG images, one per room and day, and the photo ops lived in an embedded PDF viewer that didn't always load on phones.
 
@@ -154,7 +154,7 @@ The whole launch was one post on X, on August 19, 2024. For a niche fandom and a
 
 <figure class="shot">
   <img src="/assets/field-notes/morphin-the-codebase-vol-1-03.webp" width="1280" height="720" loading="lazy" alt="Power Morphicon 2024 Planner, version 1: Panels and Photo Ops buttons, a search box for panel, room or guest, and a table grouped by day with room and time, panel and participants">
-  <figcaption><b>Version 1.</b> Two buttons, one search box, one table. Plain, but you could finally type a name and find it.</figcaption>
+  <figcaption><b>Version 1.</b> The initial version featured two buttons, one search box, and one table. Plain UI, but users could finally type a panel or guest name and find it.</figcaption>
 </figure>
 
 ### What version 1 taught me
@@ -165,11 +165,13 @@ So right after the convention I rebuilt it. The schedule moved into Sanity, with
 
 ### Rebuilt for PMC 2026
 
-I relaunched in June 2026 with the confirmed guests and filled in panels and photo ops as they were announced. Panels sit under day tabs. Photo ops filter by type and show each day's time and price, with a link straight to the ticket shop. Every guest gets a page that gathers their days, panels and photo ops, because a schedule tells you when, but a guest page tells you everything you can do with the person you came to see.
+I relaunched in June 2026 with the confirmed guests and filled in panels and photo ops as they were announced. I introduced a tabbing interface that groups Panels by day and photo ops by type. Photo ops show each day's time, price and guest appearances as well, with a link straight to the ticket vendor. Every guest gets a page that gathers their days of attendance, panels and photo ops schedules.
+
+As a fellow PMC attendee, most of my events of choice are focused on a certain guest or season, and grouping them together provides a new, convenient solution that the official website does not have.
 
 <figure class="shot shot--side">
   <img src="/assets/projects/pmc-guest.webp" width="520" height="1125" loading="lazy" alt="PMC Planner guest page for Vernon Wells: days attending, a short bio, his two panels with room and time, and his solo photo op with price and times">
-  <figcaption><b>One page per guest.</b> Panels and photo ops reference the guest in Sanity, so this page is a single query, and it stays right when the schedule changes.</figcaption>
+  <figcaption><b>The new Guest Info page.</b> Panels and photo ops reference the guest in the Sanity backend, so this page is a single query. When the schedules for Panels and Photo Ops change, this page updates by itself.</figcaption>
 </figure>
 
 ### Convention weekend

@@ -35,7 +35,7 @@ const twitch = 'https://twitch.tv/the13thgeek';
         <div class="tg-tile tg-tile--light s-5 tw-mf__side">
           <h3 class="h3">Top operatives</h3>
           <ol class="tw-ops" data-ranking aria-live="polite">
-            {[1, 2, 3].map(() => <li class="tw-op tw-skel"><div class="tw-op__np"></div><div class="tw-op__info"></div></li>)}
+            {[1, 2, 3, 4].map(() => <li class="tw-op tw-skel"><div class="tw-op__who"><span class="tw-op__avatar"></span></div><div class="tw-op__card"><div class="tw-op__np"></div><div class="tw-op__info"></div></div></li>)}
           </ol>
           <p class="meta" data-ranking-note>Ranked by EXP this season</p>
         </div>
@@ -129,23 +129,38 @@ const twitch = 'https://twitch.tv/the13thgeek';
   /* theMainframe leaderboard */
   .tw-mf__hero { text-decoration: none; }
   .tw-mf__hero .meta { color: #fff; opacity: .9; }
-  /* Top operatives: one white card per player, nameplate on top, LV | name | title below.
+  /* Top operatives: avatar + rank pill, then a white nameplate.
      Cards are built by the script, so their classes need :global(). */
   .tw-mf { grid-auto-rows: auto; }
   .tw-mf__hero { min-height: 100%; }
   .tw-mf__side { gap: var(--space-1); }
   .tw-ops { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
-  .tw-ops :global(.tw-op) { background: var(--surface); border-radius: var(--radius-md); overflow: hidden; }
-  .tw-ops :global(.tw-op__np) { position: relative; aspect-ratio: 4 / 1; background: var(--deep); } /* nameplate files are 600x150 */
+  .tw-ops :global(.tw-op) { display: grid; grid-template-columns: 76px minmax(0, 1fr); align-items: center; gap: 14px; }
+  .tw-ops :global(.tw-op__who) { display: flex; flex-direction: column; align-items: center; }
+  .tw-ops :global(.tw-op__avatar) { width: 100%; aspect-ratio: 1; border-radius: 50%; border: 3px solid var(--surface); background: var(--accent); overflow: hidden; box-sizing: border-box; }
+  .tw-ops :global(.tw-op__avatar img) { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .tw-ops :global(.tw-op__place) { position: relative; margin-top: -13px; padding: 4px 9px; border-radius: var(--radius-pill); border: 2px solid var(--light); background: var(--surface); color: var(--ink); font-size: .8rem; font-weight: 800; line-height: 1; }
+  .tw-ops :global(.tw-op:nth-child(1) .tw-op__place) { background: #ffc83d; } /* gold: 10.4:1 with --ink */
+  .tw-ops :global(.tw-op:nth-child(2) .tw-op__place) { background: #c9d0d8; } /* silver: 10.3:1 */
+  .tw-ops :global(.tw-op:nth-child(3) .tw-op__place) { background: #e39a5f; } /* bronze: 6.9:1 */
+  .tw-ops :global(.tw-op__card) { background: var(--surface); border-radius: var(--radius-md); overflow: hidden; }
+  .tw-ops :global(.tw-op__np) { aspect-ratio: 4 / 1; background: var(--deep); } /* nameplate files are 600x150 */
   .tw-ops :global(.tw-op__np img) { display: block; width: 100%; height: 100%; object-fit: cover; }
-  .tw-ops :global(.tw-op__rank) { position: absolute; left: 8px; top: 8px; background: rgba(0,0,0,.7); color: #fff; font: 800 .9rem/1 var(--font-dot); padding: 5px 7px; border-radius: 6px; }
-  .tw-ops :global(.tw-op__info) { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: baseline; gap: 10px; padding: 8px 12px; min-height: 36px; box-sizing: border-box; }
-  .tw-ops :global(.tw-op__lv) { font: 800 1.15rem/1 var(--font-dot); color: var(--accent); white-space: nowrap; }
+  .tw-ops :global(.tw-op__info) { display: flex; align-items: baseline; gap: 10px; padding: 8px 12px; min-height: 36px; box-sizing: border-box; }
+  .tw-ops :global(.tw-op__lv) { flex: none; font: 800 1.15rem/1 var(--font-dot); color: var(--accent); }
   .tw-ops :global(.tw-op__lv small) { font-size: .7rem; margin-right: 2px; color: var(--ink); } /* label neutral, number in accent */
-  .tw-ops :global(.tw-op__name) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .tw-ops :global(.tw-op__title) { font-size: .8rem; color: var(--ink-muted); white-space: nowrap; }
-  .tw-ops .tw-skel { background: var(--surface) !important; }
-  .tw-ops .tw-skel .tw-op__np { background: var(--line); }
+  .tw-ops :global(:is(.tw-op__name, .tw-op__title)) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tw-ops :global(.tw-op__title) { flex-shrink: 20; margin-left: auto; font-size: .8rem; color: var(--ink-muted); } /* gives up space before the name does */
+  .tw-ops .tw-skel { background: none !important; }
+  .tw-ops .tw-skel :is(.tw-op__avatar, .tw-op__np) { background: var(--line); }
+  /* Narrow column: smaller avatar, title goes under the name */
+  @media (max-width: 79.99rem) {
+    .tw-ops :global(.tw-op) { grid-template-columns: 52px minmax(0, 1fr); gap: 8px; }
+    .tw-ops :global(.tw-op__info) { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 6px; padding: 8px 10px; line-height: 1.25; }
+    .tw-ops :global(.tw-op__name) { font-size: .95rem; }
+    .tw-ops :global(.tw-op__title) { grid-column: 2; margin: 0; }
+    .tw-ops :global(.tw-op__title:empty) { display: none; }
+  }
 
   /* VOD cards (built by the script) */
   /* The rail's <section> is rendered by Rail.astro, so rules that start at .tw-vods must be :global */

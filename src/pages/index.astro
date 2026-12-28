@@ -35,15 +35,18 @@ const [leadNote, ...otherNotes] = await getLatestFieldNotes(3);
               {leadProject.data.home?.tag && <Tag>{leadProject.data.home.tag}</Tag>}
               <h3 class="tg-card__title">{leadProject.data.title}</h3>
               <p>{leadProject.data.home?.blurb}</p>
+              <span class="tg-card__meta">{leadProject.data.tech.slice(0, 6).join(' · ')}</span>
             </div>
           </a>
         )}
         {sideProjects.slice(0, 2).map((p) => (
           <a class="tg-card tg-card--row s-5 r-2" href={hasPage(p) ? projectHref(p) : '/projects/'}>
             <div class="tg-card__media" style={`background-image:url(${p.data.image})`}></div>
-            <div class="tg-card__body">
+            <div class="tg-card__body home-side__body">
+              {p.data.home?.tag && <Tag>{p.data.home.tag}</Tag>}
               <h3 class="tg-card__title home-small-title">{p.data.title}</h3>
               <p class="meta">{p.data.home?.blurb}</p>
+              <span class="tg-card__meta home-side__tech">{p.data.tech.slice(0, 3).join(' · ')}</span>
             </div>
           </a>
         ))}
@@ -127,6 +130,8 @@ const [leadNote, ...otherNotes] = await getLatestFieldNotes(3);
   .home-lead__media { aspect-ratio: auto; flex: 1; }
   .home-lead__body { flex: 0; }
   .home-lead__body :global(.tg-tag) { align-self: start; }
+  .home-side__body :global(.tg-tag) { align-self: start; }
+  .home-side__tech { margin-top: auto; }
 
   .home-note-lead { text-decoration: none; }
   .home-note__media { aspect-ratio: auto; flex: 0 0 38%; }

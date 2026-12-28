@@ -7,7 +7,7 @@ order: 1
 image: /assets/projects/themainframe.webp
 imageAlt: "A tilted bento grid of theMainframe on navy: the song request panel, a stream info tile, my profile card with level and EXP and my equipped user card in the middle, with viewer nameplates filling the grid around them"
 url: https://mainframe.the13thgeek.com
-tech: ["React 18", "Vite", "SCSS", "Node.js", "Express", "MySQL on AWS", "WebSocket", "Twitch API", "Firebot", "OBS", "Docker", "Fly.io", "GitHub Actions"]
+tech: ["WebSocket", "Twitch API", "Node.js", "Express", "MySQL on AWS", "React 18", "Vite", "SCSS", "Firebot", "OBS", "Docker", "Fly.io", "GitHub Actions"]
 
 home:
   tag: Case study

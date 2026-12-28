@@ -33,4 +33,5 @@ export const ranking: RankItem[] = [
   { twitch_display_name: 'pixelpal', level: 42, twitch_avatar: '', sysname: 'stratos', active_nameplate: 'Team Stratos', equipped_title: 'Sky Marshal' },
   { twitch_display_name: 'morphin_mo', level: 39, twitch_avatar: '', sysname: '2025vinyl', active_nameplate: '2025 Vinyl' },
   { twitch_display_name: 'chibivolt_the_long_name', level: 35, twitch_avatar: '', sysname: 'sakurap', active_nameplate: 'Sakura', equipped_title: 'Heist Mastermind' },
+  { twitch_display_name: 'the13thgeek', level: 13, twitch_avatar: '', sysname: 'ddr1', active_nameplate: 'Hot Stepper' },
 ];
