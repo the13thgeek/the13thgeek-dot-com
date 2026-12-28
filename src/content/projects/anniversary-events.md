@@ -66,7 +66,7 @@ caseStudy:
       kicker: "!grab · !steal · !pass · !use"
       span: 6
       rows: 2
-      body: "Grab a loose Diamond, steal it from a rival, pass it to a teammate, use your contraband. Simple enough that anyone could join mid-round."
+      body: "Grab a loose Diamond, steal it from a rival, pass it to a teammate, use a contraband item. Simple enough that anyone could join mid-round."
     - title: A storyteller, not an AI
       kicker: the13throBOT
       span: 6
