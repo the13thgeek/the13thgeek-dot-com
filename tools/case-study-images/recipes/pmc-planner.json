@@ -286,7 +286,7 @@
    "publish": "/assets/projects/pmc-json.webp"
   },
   {
-   "_note": "The official Saturday schedule (768px copy) with the Johnny Yong Bosch and Jason Narvy row enlarged: the description is set far smaller than the rest of the table.",
+   "_note": "The official Saturday schedule with the Johnny Yong Bosch and Jason Narvy row enlarged: the description is set far smaller than the rest of the table.",
    "name": "schedule-zoom",
    "outputs": [
     "figure-wide"
@@ -301,30 +301,30 @@
      "y": 0.05,
      "w": 0.86,
      "crop": [
-      14,
-      40,
-      740,
-      436
+      25,
+      72,
+      1339,
+      789
      ]
     },
     {
      "src": "../sources/pmc-planner/official-schedule-2024.png",
      "type": "detail",
      "crop": [
-      168,
-      370,
-      288,
-      48
+      304,
+      670,
+      520,
+      86
      ],
      "w": 0.62,
      "border": "accent",
      "zoom_from": {
       "layer": 0,
       "rect": [
-       168,
-       370,
-       288,
-       48
+       304,
+       670,
+       520,
+       86
       ]
      }
     }
