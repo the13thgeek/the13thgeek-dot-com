@@ -81,12 +81,17 @@ function showRanking(rows: RankItem[] | null) {
     return;
   }
   // Nameplate is decorative (alt=""), the name is what matters. sysname is a file name, so allow only safe characters
-  list.innerHTML = rows.slice(0, 3).map((r, i) => {
+  const places = ['1st', '2nd', '3rd', '4th'];
+  list.innerHTML = rows.slice(0, 4).map((r, i) => {
     const plate = /^[\w-]+$/.test(r.sysname ?? '') ? `<img src="/assets/twitch/nameplates/${r.sysname}.webp" alt="" width="600" height="150" loading="lazy">` : '';
+    const avatar = r.twitch_avatar ? `<img src="${esc(r.twitch_avatar)}" alt="" width="76" height="76" loading="lazy">` : '';
     return `<li class="tw-op">
-      <div class="tw-op__np">${plate}<span class="tw-op__rank"><span class="tg-sr">Rank </span>${String(i + 1).padStart(2, '0')}</span></div>
-      <div class="tw-op__info"><span class="tw-op__lv"><small>LV</small>${r.level}</span><b class="tw-op__name">${esc(r.twitch_display_name)}</b><span class="tw-op__title">${esc(r.equipped_title ?? '')}</span></div>
-    </li>`;
+     <div class="tw-op__who"><span class="tw-op__avatar">${avatar}</span><span class="tw-op__place">${places[i]}</span></div>
+     <div class="tw-op__card">
+        <div class="tw-op__np">${plate}</div>
+        <div class="tw-op__info"><span class="tw-op__lv"><small>LV</small>${r.level}</span><b class="tw-op__name">${esc(r.twitch_display_name)}</b><span class="tw-op__title">${esc(r.equipped_title ?? r.title ?? '')}</span></div>
+     </div>    
+     </li>`;
   }).join('');
 }
 
