@@ -19,7 +19,7 @@ export const getStaticPaths = (async () => {
 
 const { note, older, newer } = Astro.props;
 const { Content } = await render(note);
-const { title, excerpt, pubDate, updatedDate, readingTime, featuredImage, featuredImageAlt, tags } = note.data;
+const { title, excerpt, pubDate, updatedDate, originalDate, readingTime, featuredImage, featuredImageAlt, tags } = note.data;
 const [category] = categoriesOf(note);
 
 // Share links need the full public URL, not just the path
@@ -52,6 +52,7 @@ const shares = [
           <p class="meta">
             <time datetime={pubDate.toISOString()}>{formatDate(pubDate, 'medium')}</time>
             {readingTime && <> &middot; {readingTime} min read</>}
+            {originalDate && <> &middot; originally <time datetime={originalDate.toISOString()}>{formatDate(originalDate, 'medium')}</time></>}
             {updatedDate && <> &middot; updated <time datetime={updatedDate.toISOString()}>{formatDate(updatedDate, 'medium')}</time></>}
           </p>
         </div>
@@ -62,7 +63,10 @@ const shares = [
 
       <div class="fn-body">
         <div class="tg-tile fn-body__main">
-          <div class="tg-prose"><Content /></div>
+          <div class="tg-prose">
+            {category === 'Lost Chronicles' && <p class="fn-series">“Lost Chronicles” are memories of past adventures itching to be recorded down in history.</p>}
+            <Content />
+          </div>
         </div>
 
         <aside class="fn-side" aria-label="About this entry">
@@ -151,6 +155,18 @@ const shares = [
   .fn-body { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--space-1); margin-top: var(--space-1); align-items: start; }
   .fn-body__main { padding: var(--space-3) var(--space-4); }
   .fn-body__main :global(.tg-prose img) { height: auto; display: block; }
+  
+  /* The line that opens every Lost Chronicles entry */
+  .fn-series { padding-bottom: var(--space-1); border-bottom: 2px dashed var(--line); font-style: italic; color: var(--ink-muted); }
+
+  /* Reflection at the end of a Lost Chronicles repost: today's me talking over the old post, like a DVD commentary track */
+  .fn-body__main :global(.fn-commentary) { position: relative; margin: 112px 0 var(--space-3); padding: var(--space-3); border-radius: var(--radius-lg); background: var(--chrome); color: var(--on-chrome); }
+  .fn-body__main :global(.fn-commentary p) { margin-bottom: 1rem; }
+  .fn-body__main :global(.fn-commentary p:last-child) { margin-bottom: 0; }
+  .fn-body__main :global(.fn-commentary::before) { content: "Commentary track"; display: block; font-family: var(--font-dot); font-weight: 800; color: var(--light); }
+  .fn-body__main :global(.fn-commentary::after) { content: ""; position: absolute; right: var(--space-3); bottom: 100%; width: 96px; height: 96px; background: url(/assets/about/geek-lurk.webp) bottom / contain no-repeat; }
+  .fn-body__main :global(.fn-commentary > h2) { margin-top: 0; margin-bottom: 1rem; }
+  
   .fn-side { position: sticky; top: var(--space-2); display: flex; flex-direction: column; gap: var(--space-1); }
   .fn-side .tg-tile { min-height: 0; }
   .fn-author { display: flex; align-items: center; gap: 12px; }
@@ -191,6 +207,8 @@ const shares = [
     .fn-head__media { aspect-ratio: 16 / 9; order: -1; }
     .fn-head h1 { font-size: 2rem; }
     .fn-body__main { padding: var(--space-2); }
+    .fn-body__main :global(.fn-commentary) { padding: var(--space-2); }
+    .fn-body__main :global(.fn-commentary::after) { right: var(--space-2); }
     .fn-side { grid-template-columns: minmax(0, 1fr); }
     .fn-ticket { grid-template-columns: minmax(0, 1fr); -webkit-mask: none; mask: none; }
     .fn-ticket::after { display: none; }

@@ -24,6 +24,7 @@ const fieldNotesCollection = defineCollection({
     excerpt: z.string().optional(), // Auto-generated excerpt from content
     pubDate: z.date(),
     updatedDate: z.date().optional(),
+    originalDate: z.date().optional(), // when it was first written, or when it happened
     author: z.string().default('Your Name'), // Change this to your name
     categories: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
