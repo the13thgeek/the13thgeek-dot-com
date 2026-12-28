@@ -7,7 +7,7 @@ and version numbers follow the [release rules in the README](README.md#releases)
 
 Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 
-## [2.0.5] - Unreleased
+## [2.0.5] - 2026-12-27
 
 ### Added
 - [Profile] "How I work" and "Levelling up" tiles
