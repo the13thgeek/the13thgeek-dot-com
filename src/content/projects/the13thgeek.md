@@ -22,6 +22,7 @@ versions:
 
 home:
   blurb: This site, v2 in Astro
+  tag: Project
 
 highlights:
   - { label: Online since 2005, value: "10 versions" }
