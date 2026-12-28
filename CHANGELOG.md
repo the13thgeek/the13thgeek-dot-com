@@ -7,7 +7,7 @@ and version numbers follow the [release rules in the README](README.md#releases)
 
 Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 
-## [2.0.5] - 2026-12-28
+## [2.0.6] - 2026-12-28
 
 ### Changed
 - [Home] Added tags and stack information for Projects
