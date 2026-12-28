@@ -62,7 +62,7 @@ caseStudy:
       icon: camera
       rows: 3
       body: "Solo, in-costume and group sessions, each with its days, times and price."
-    - title: Guest pages that stays updated
+    - title: Guest pages that stay updated
       kicker: Sanity
       span: 6
       rows: 3
