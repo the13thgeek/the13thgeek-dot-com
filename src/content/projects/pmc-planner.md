@@ -143,7 +143,7 @@ That meant pinch, zoom and pan across a dozen images to answer "when is that pan
 
 ### Four hours, the Monday before the con
 
-I had just learned React, so I built the smallest thing that could help: a React and Vite app that reads two JSON files, one for panels and one for photo ops, and filters them as users type. I informed my Ranger group chat about this idea and initially mentioned that I could get it done _within an hour or two_. Within a few minutes I managed to get a basic search functionality working. and most of it went into typing every row of the official images into JSON.
+I had just learned React, so I built the smallest thing that could help: a React and Vite app that reads two JSON files, one for panels and one for photo ops, and filters them as users type. I informed my Ranger group chat about this idea and initially mentioned that I could get it done _within an hour or two_. Within a few minutes I managed to get a basic search functionality working, and most of it went into typing every row of the official images into JSON.
 
 <figure class="shot">
   <img src="/assets/projects/pmc-build-day.webp" width="1200" height="675" loading="lazy" alt="Two early versions of the Planner: a plain table filtered by the word Johnny, and the same table restyled in red and black">
