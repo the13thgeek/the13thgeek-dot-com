@@ -94,7 +94,7 @@ Throughout its multiple incarnations, many design elements and concepts formed f
 
   <figure class="shot">
     <img src="/assets/projects/the13thgeek-content-files.webp" width="1200" height="675" loading="lazy" alt="Two code editor panels. Left, from 2005: library/entries.php, a PHP array listing each post's code, title, date and time, plus the start of entry/0629051.wcpx, a post written as an HTML paragraph. Right, today: whats-next.md with YAML frontmatter for title, reading time, date, author, category and featured image, then the post text">
-    <figcaption><b>Same idea, 19 years apart.</b> In 2005, a PHP array indexed the posts and each one lived in its own include file. Today it's one Markdown file per post with typed frontmatter.</figcaption>
+    <figcaption><b>Same idea, 21 years apart.</b> In 2005, a PHP array indexed the posts and each one lived in its own include file. Today it's one Markdown file per post with typed frontmatter.</figcaption>
   </figure>
 - **Release notes/History.**
   For every version of my site, I've always added historical info and showcased how the layout evolved throughout the ages.
