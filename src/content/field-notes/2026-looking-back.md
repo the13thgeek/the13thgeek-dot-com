@@ -59,3 +59,19 @@ Two weeks wasn't enough. I _must_ go back!
 At the tail-end of April and beginning of May was our local sakura season - hence, double-blossoms!
 
 ![Two photos of me with cherry blossoms: in front of Osaka Castle, and outside Robarts Library in Toronto](/assets/field-notes/2026-double-blossom.webp "Double blossoms: Osaka, then Toronto")
+
+## June
+
+As the temperature heats up, more events started unfolding. It was this month when my Rangers friends and I went to a small convention in St. Catharines to meet our favourite Lightspeed Rescue Rangers, Carter (Sean Cw Johnson) and Kelsey (Sasha Craig)! And speaking of Ranger friends, later in the same month, one of our Ranger friends tied the knot with his fiance in an intimate but sweet occasion. We're actual superheroes, we fight \[monsters\] hard, we party hard!
+
+* ![Me in the middle posing with Sean Cw Johnson (left) and Sasha Craig (right), part of the Power Rangers Lightspeed Rescue cast holding their Ranger helmets.](/assets/field-notes/2026-jun-lightspeed.webp)
+* ![Me posing in a suit outdoors at a friend's wedding, with a visible Red Ranger pin on the lapel](/assets/field-notes/2026-jun-wedding2-landscape.webp)
+* ![Me taking a group selfie with three other friends at the ceremony, all dressed in formal attire](/assets/field-notes/2026-jun-wedding1.webp)
+
+## July
+
+July was pretty big, because it had three events - it's the Toronto Tamagotchi Club picnic, TFCon (a Transformers convention) which takes place in the city and it gives me the chance to reunite with my friends from Hamilton; and my birthday and Twitch anniversary (they fall on the same day)!
+
+* ![Selfie at a Toronto Tamagotchi Club picnic, with Tamagotchis and snacks all over the blankets](/assets/field-notes/2026-jul-tamagotchi.webp)
+* ![Me and three friends at TFCon, three of us in matching Kamen Rider caps from Tokyo](/assets/field-notes/2026-jul-tfcon.webp)
+* ![My stream at midnight on my birthday and stream anniversary, with me giving a peace sign on camera and birthday wishes in the chat](/assets/field-notes/2026-jul-bday-stream-anniv.webp)
