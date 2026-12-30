@@ -7,7 +7,7 @@ author: "the13thgeek"
 categories: ["Journal"]
 tags: ["new-year"]
 featuredImage: "/assets/field-notes/2026-recap-grid.webp"
-featuredImageAlt: "2026 projected on the CN Tower"
+featuredImageAlt: "A grid of 36 selfies and photos from my 2026"
 ---
 
 It's that time of the year where we look back on what 2026 was.
@@ -28,7 +28,7 @@ February was rather chill, _literally_. While most of the city was recovering fr
 
 ## March
 
-I was mostly "behaved" in March because I was preparing for a trip to Japan later in the month so there wasn't much activity, other than Toronto Comicon where I was only able to attend for a day, as my flight is scheduled to leave the day after the con!
+I was mostly "behaved" in March because I was preparing for a trip to Japan later in the month so there wasn't much activity, other than Toronto Comicon where I was only able to attend for a day, as my flight was scheduled to leave the day after the con!
 
 * ![A bench buried under thick snow after the first January storm in Toronto](/assets/field-notes/2026-jan-storm.webp "The aftermath of the snowstorm")
 * ![Blue, myself as Armoured Red and Green Ranger cosplayers posing behind our booth table at AFCC](/assets/field-notes/2026-jan-afcc.webp "RGB Rangers!")
