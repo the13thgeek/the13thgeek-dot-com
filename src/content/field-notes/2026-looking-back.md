@@ -30,8 +30,8 @@ February was rather chill, _literally_. While most of the city was recovering fr
 
 I was mostly "behaved" in March because I was preparing for a trip to Japan later in the month so there wasn't much activity, other than Toronto Comicon where I was only able to attend for a day, as my flight was scheduled to leave the day after the con!
 
-* ![A bench buried under thick snow after the first January storm in Toronto](/assets/field-notes/2026-jan-storm.webp "The aftermath of the snowstorm")
-* ![Blue, myself as Armoured Red and Green Ranger cosplayers posing behind our booth table at AFCC](/assets/field-notes/2026-jan-afcc.webp "RGB Rangers!")
+* ![A bench buried under thick snow after the first January storm in Toronto](/assets/field-notes/2026-jan-storm.webp "The aftermath of the first snowstorm")
+* ![Me as the Armoured Red Ranger, with Blue and Green Ranger cosplayers, posing behind our booth table at AFCC](/assets/field-notes/2026-jan-afcc.webp "RGB Rangers!")
 * ![Friends playing four-player Mario Kart at a retro arcade bar](/assets/field-notes/2026-feb-arcade.webp "I love Mario Kart. I still hate the spiny shells!")
 
 ## April
@@ -45,7 +45,7 @@ After eight long years (though the pandemic made it feel **much** longer), I fin
 Two weeks wasn't enough. I _must_ go back!
 
 * ![Me standing in front of the life-sized Gundam Unicorn in Odaiba](/assets/field-notes/2026-mar-gundam.webp)
-* ![Me posing with two friends in front of the Asakusa Temple](/assets/field-notes/2026-mar-asakusa.webp)
+* ![Me posing with two friends in front of the Sensō-ji Temple in Asakusa](/assets/field-notes/2026-mar-asakusa.webp)
 * ![Me doing a pose in teamLab Borderless around fake bamboo shoots with artificial projections in the background](/assets/field-notes/2026-mar-teamlab-borderless.webp)
 * ![Looking at another bullet train from our window seat](/assets/field-notes/2026-apr-shinkansen.webp)
 * ![Toby, my green crochet dinosaur travel plushie sitting by the shinkansen window with a Japanese countryside view](/assets/field-notes/2026-apr-travel-plushie.webp)
