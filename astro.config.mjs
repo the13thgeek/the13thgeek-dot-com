@@ -7,6 +7,7 @@ import rehypeChatReplays from './src/lib/markdown/rehype-chat-replays';
 import rehypeEmbeds from './src/lib/markdown/rehype-embeds';
 import rehypeFigures from './src/lib/markdown/rehype-figures';
 import rehypeImageSizes from './src/lib/markdown/rehype-image-sizes';
+import rehypeExternalLinks from './src/lib/markdown/rehype-external-links';
 
 // https://astro.build/config
 export default defineConfig({
@@ -46,7 +47,7 @@ export default defineConfig({
   // lone replay: links -> Twitch-style chat boxes, lone video/social links -> click-to-load players and link cards, images -> figures and galleries,
   // then real width/height on every image. Fenced code (```js) is coloured by Shiki, built into Astro.
   markdown: {
-    processor: satteri({ hastPlugins: [rehypeChatReplays, rehypeEmbeds, rehypeFigures, rehypeImageSizes] }),
+    processor: satteri({ hastPlugins: [rehypeChatReplays, rehypeEmbeds, rehypeFigures, rehypeImageSizes, rehypeExternalLinks] }),
     shikiConfig: { theme: 'github-dark-default' },
   },
   base: '/',
