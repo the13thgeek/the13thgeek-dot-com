@@ -15,6 +15,9 @@ Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 - [Field Notes] Added external link handling
 - [Field Notes] Added Spotify embed support
 
+### Fixed
+- [Field Notes] Evening posts now show the correct date
+
 ## [2.0.6] - 2026-12-28
 
 ### Changed
