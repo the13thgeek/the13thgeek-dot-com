@@ -8,6 +8,7 @@ categories: ["Journal"]
 tags: ["new-year"]
 featuredImage: "/assets/field-notes/2026-recap-grid.webp"
 featuredImageAlt: "A grid of 36 selfies and photos from my 2026"
+draft: true
 ---
 
 It's that time of the year where we look back on what 2026 was.
