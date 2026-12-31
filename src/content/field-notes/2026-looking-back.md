@@ -1,7 +1,7 @@
 ---
 title: "2026: Looking Back"
 excerpt: "Let's look back at the Year of Doubles!"
-readingTime: 3
+readingTime: 7
 pubDate: 2026-12-31T16:01:11-05:00
 author: "the13thgeek"
 categories: ["Journal"]
@@ -73,7 +73,7 @@ As the temperature heats up, more events started unfolding. It was this month wh
 
 July was pretty big, because it had three events - it's the Toronto Tamagotchi Club picnic, TFCon (a Transformers convention) which takes place in the city and it gave me the chance to reunite with my friends from Hamilton; and my birthday and Twitch anniversary (they fall on the same day)!
 
-* ![Selfie at a Toronto Tamagotchi Club picnic, with Tamagotchis and snacks all over the blankets](/assets/field-notes/2026-jul-tamagotchi.webp "Bonding with fellow virtual pet afficionados")
+* ![Selfie at a Toronto Tamagotchi Club picnic, with Tamagotchis and snacks all over the blankets](/assets/field-notes/2026-jul-tamagotchi.webp "Bonding with fellow virtual pet aficionados")
 * ![Me and three friends at TFCon, three of us in matching Kamen Rider caps from Tokyo](/assets/field-notes/2026-jul-tfcon.webp "TFCon doubles as a reunion!")
 * ![My stream at midnight on my birthday and stream anniversary, with me giving a peace sign on camera and birthday wishes in the chat](/assets/field-notes/2026-jul-bday-stream-anniv.webp "My birthday and Twitch anniversary share the same date!")
 
@@ -91,7 +91,7 @@ It's the same month I kicked the PMC Planner development into full gear. I did s
 
 FanExpo Canada took place in August as well, on the exact same weekend as PMC! I was checking the website and doing remote last-minute schedule updates while attending FanExpo, in a Red Ranger suit! We pretty much made our own mini-PMC here in Toronto, though we do plan on attending in 2028.
 
-![My Power Rangers cosplay group striking poses on the grass with the CN Tower on the background](/assets/field-notes/2026-aug-fanexpo.webp "Our own mini-PMC, with a slightly taller Command Center!")
+![My Power Rangers cosplay group striking poses on the grass with the CN Tower in the background](/assets/field-notes/2026-aug-fanexpo.webp "Our own mini-PMC, with a slightly taller Command Center!")
 
 ## September 
 
@@ -115,7 +115,7 @@ He's now a very energetic kid who loves Lego (good choice) and bullet trains. Be
 * ![A tall stack of balanced stones on a rocky lakeshore, with calm water and forested mountains behind it](/assets/field-notes/2026-oct-beautifulbc.webp "Beautiful British Columbia")
 * ![Me smiling in sunglasses on a plaza in Langley, under rows of colourful umbrellas hanging between autumn trees](/assets/field-notes/2026-oct-langley.webp "No rain, plenty of umbrellas in Langley!")
 
-It was a short but good vacation - we went on short hikes, had heavy meals and did a lot of strolling. BC is beautiful especially at that time do the year as well! I got the chance to take a break from work, spending time with family.
+It was a short but good vacation - we went on short hikes, had heavy meals and did a lot of strolling. BC is beautiful especially at that time of the year as well! I got the chance to take a break from work, spending time with family.
 
 ## November
 
