@@ -82,7 +82,7 @@ export async function getAllTags(): Promise<string[]> {
  */
 export function formatDate(date: Date, style: 'full' | 'long' | 'medium' | 'short' = 'long'): string {
   return new Intl.DateTimeFormat('en-US', {
-    dateStyle: style, timeZone: 'UTC',
+    dateStyle: style, timeZone: 'America/Toronto',
   }).format(date);
 }
 

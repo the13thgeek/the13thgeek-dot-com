@@ -10,6 +10,8 @@ featuredImage: "/assets/field-notes/2026-recap-grid.webp"
 featuredImageAlt: "A grid of 36 selfies and photos from my 2026"
 ---
 
+[Test](https://open.spotify.com/track/3nb5iaA8VZOXxZ1NEFQ9y8?si=d2c03554387b44c8)
+
 It's that time of the year where we look back on what 2026 was.
 
 Exactly a year ago I dubbed 2026 as the _double_ year - because 26 is a double-13 (lucky number) and a double-blossom year. Yes, you heard that right! I experienced two cherry blossom seasons this year because Japan and Toronto's take place a month apart. But more on that later...
