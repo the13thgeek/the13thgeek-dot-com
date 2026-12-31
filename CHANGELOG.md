@@ -7,6 +7,11 @@ and version numbers follow the [release rules in the README](README.md#releases)
 
 Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 
+## [2.0.7] - 2026-12-30
+
+### Added
+- [Field Notes] Bluesky sharing option
+
 ## [2.0.6] - 2026-12-28
 
 ### Changed
