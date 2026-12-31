@@ -90,7 +90,7 @@ It's the same month I kicked the PMC Planner development into full gear. I did s
 
 FanExpo Canada took place in August as well, on the exact same weekend as PMC! I was checking the website and doing remote last-minute schedule updates while attending FanExpo, in a Red Ranger suit! We pretty much made our own mini-PMC here in Toronto, though we do plan on attending in 2028.
 
-![My Power Rangers cosplay group striking poses on the grass with the CN Tower in the background](/assets/field-notes/2026-aug-fanexpo.webp "Our own mini-PMC, with a slightly taller Command Center!")
+![My Power Rangers cosplay group striking poses on the grass with the CN Tower in the background](/assets/field-notes/2026-aug-fanexpo.webp#zoom "Our own mini-PMC, with a slightly taller Command Center!")
 
 ## September 
 
