@@ -75,3 +75,82 @@ July was pretty big, because it had three events - it's the Toronto Tamagotchi C
 * ![Selfie at a Toronto Tamagotchi Club picnic, with Tamagotchis and snacks all over the blankets](/assets/field-notes/2026-jul-tamagotchi.webp "Bonding with fellow virtual pet afficionados")
 * ![Me and three friends at TFCon, three of us in matching Kamen Rider caps from Tokyo](/assets/field-notes/2026-jul-tfcon.webp "TFCon doubles as a reunion!")
 * ![My stream at midnight on my birthday and stream anniversary, with me giving a peace sign on camera and birthday wishes in the chat](/assets/field-notes/2026-jul-bday-stream-anniv.webp "My birthday and Twitch anniversary share the same date!")
+
+## August
+
+Another big month, as this was when one of my best friends in Winnipeg came to visit Toronto and we all went to see the Transformers-themed Blue Jays game and spent a few days enjoying downtown and visiting our Hamilton friend. I've always enjoyed touring people around Toronto. It reminds me of my Downtown Watch days when we gave directions and recommendations to tourist groups during festivals and other big events.
+
+![Me and three friends with our arms around each other in the stands at the Blue Jays stadium, with the field behind us](/assets/field-notes/2026-aug-bluejays.webp "Transformers day at the (Rogers Centre) Skydome!")
+
+It's the same month I kicked the PMC Planner development into full gear. I did some UI improvements and continuously monitored the website for new guest and panel announcements. Unfortunately due to a lack of vacation days (my Japan trip consumed my entire PTO) I was unable to attend PMC, but this was also the year that my work reached PMC staff! After I'd mostly flown under the radar in 2024, they reached out to me and we began coordinating schedules.
+
+![My post on X announcing PMC Planner 2026, with 4,173 views, 21 reposts and 37 likes](/assets/field-notes/2026-aug-planner.webp "The post that travelled a bit further than I expected")
+
+[Plan your PMC weekend!](https://x.com/the13thgeek/status/2091673803285758118)
+
+FanExpo Canada took place in August as well, on the exact same weekend as PMC! I was checking the website and doing remote last-minute schedule updates while attending FanExpo, in a Red Ranger suit! We pretty much made our own mini-PMC here in Toronto, though we do plan on attending in 2028.
+
+![My Power Rangers cosplay group striking poses on the grass with the CN Tower on the background](/assets/field-notes/2026-aug-fanexpo.webp "Our own mini-PMC, with a slightly taller Command Center!")
+
+## September 
+
+This is when I switched places with my Winnipeg best friend - during the Labour Day long weekend, it was my turn to visit Winnipeg (the old stomping grounds!) and catch up on different friend groups. I got an invite from past connections as well to check out the rooftop amenities in 300 Main, Winnipeg's tallest building, as I used to be their web developer back in the day.
+
+![Me with my arms wide open in front of the giant Winnipeg sign on a sunny day](/assets/field-notes/2026-sep-winnipeg.webp "Winnipeg! It's like I never left... sort of.")
+
+I got to walk around my old downtown neighbourhood and some familiar spots and looked back on what my life used to look like a few years ago when I lived there. Some old haunts are gone, and some are there but with new staff. It's an odd mix of familiarity and being lost in a place I used to know like the back of my hand.
+
+* ![The busy food hall at The Forks Market, with long wooden tables under big hanging lamps and a glass roof](/assets/field-notes/2026-sep-theforks.webp "The Forks, still one of my favourite spots in Winnipeg")
+* ![A tall apartment building with long rows of balconies, rising behind a leafy garden](/assets/field-notes/2026-sep-oldapt.webp "Got nostalgic after passing by my old apartment building...")
+* ![View over downtown Winnipeg from 300 Main, with the arena in the middle and flat prairie all the way to the horizon](/assets/field-notes/2026-sep-300main.webp "The view from 300 Main. Look at how flat the prairies are!")
+
+## October
+
+I hadn't visited my parents and siblings in Vancouver since my unemployment phase in 2024, so I figured I might as well spend Thanksgiving there and also bond with my young nephew. During my few days' vacation in 2024, I was able to slowly train the little guy to walk! 
+
+He's now a very energetic kid who loves Lego (good choice) and bullet trains. Because I'm trying to establish the Cool Uncle image, I gifted him a new Lego set while we were at the mall and we had so much fun building it together. 
+
+* ![A selfie of my family around a long wooden table full of Thanksgiving food](/assets/field-notes/2026-oct-thanksgiving.webp "Thanksgiving dinner with the whole family")
+* ![A tall stack of balanced stones on a rocky lakeshore, with calm water and forested mountains behind it](/assets/field-notes/2026-oct-beautifulbc.webp "Beautiful British Columbia")
+* ![Me smiling in sunglasses on a plaza in Langley, under rows of colourful umbrellas hanging between autumn trees](/assets/field-notes/2026-oct-langley.webp "No rain, plenty of umbrellas in Langley!")
+
+It was a short but good vacation - we went on short hikes, had heavy meals and did a lot of strolling. BC is beautiful especially at that time do the year as well! I got the chance to take a break from work, spending time with family.
+
+## November
+
+Together with the temperatures, things have begun winding down. This was when I upgraded my NAS from 2-bay to a 4-bay for a storage expansion, scored a cheap 8GB RAM upgrade, and I've begun tinkering around with Subwave, an LLM-powered radio station using my existing music backup library. I began setting up programs catering to different moods and genres that I can tune in while either doing portfolio work or house chores.
+
+I also did another ritual which is to attend the annual Santa Claus parade so I can ask Santa what I want for Christmas (and New Year by extension).
+
+![Santa waving from his sleigh behind a team of flying reindeer, on a rooftop float at Toronto's Santa Claus Parade](/assets/field-notes/2026-nov-santa.webp "Dear Santa, I've been good this year...")
+
+## December 
+
+Other than the busy holiday season, this was when I found the motivation to go back to working on this website. I stepped back, had a second look at its design, and this time it finally clicked. What followed was a lot of late nights, and I finally wrote about projects I'd never properly documented before.
+
+It went live on Christmas night, and three days later I published the first post on it, exactly 15 years after I launched my first blog in Canada. Not a bad gift to myself!
+
+## 2026 will be known for...
+
+* Living up to its "double" reputation. Double snowstorms, double cherry blossoms, double conventions in one weekend, and a double birthday/Twitch anniversary celebration!
+* Returning to Japan, and improving my conversational Japanese
+* My Winnipeg and Vancouver trips
+* PMC Planner's second run: over 400 users, and official recognition from the staff!
+* Upgrading my NAS, and learning basic Docker in the process
+* Learning more React, Node and TypeScript
+
+## 2026 could've used more...
+
+* PMC (in person!)
+* Energy for streaming and extracurricular activities
+* Cheap storage 😂
+
+This year has been a wild rollercoaster ride. I ended [my 2019 recap](/field-notes/2019-in-recap/) by telling 2020 it had big shoes to fill. It ended up keeping those shoes indoors, but eventually they made it to Toronto.
+
+For 2027, I'm hoping for new challenges and room to grow in my career, and the energy to keep enjoying the life I've been building here: more cons to cosplay at, more time with friends, and a more regular streaming schedule.
+
+Thank you to my friends, colleagues and family for sticking with me this year through thick and thin. I hope the next year gives us more reasons to be grateful, and more occasions to celebrate together.
+
+![A grid of 36 selfies and group photos with friends and family from 2026](/assets/field-notes/2026-recap-grid.webp "Thank you for the adventures!")
+
+Here's to '27! 🥂
