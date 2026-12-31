@@ -2,7 +2,7 @@
 title: "2026: Looking Back"
 excerpt: "Let's look back at the Year of Doubles!"
 readingTime: 7
-pubDate: 2026-12-30T23:31:11-05:00
+pubDate: 2026-12-30T23:29:11-05:00
 author: "the13thgeek"
 categories: ["Journal"]
 tags: ["new-year"]
