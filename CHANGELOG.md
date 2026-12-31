@@ -11,6 +11,7 @@ Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 
 ### Added
 - [Field Notes] Bluesky sharing option
+- [Field Notes] Zoom capability on some images
 
 ## [2.0.6] - 2026-12-28
 

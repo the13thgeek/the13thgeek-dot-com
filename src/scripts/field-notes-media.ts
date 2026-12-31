@@ -25,7 +25,7 @@ if (zoomButtons.length) {
   dialog.className = 'lightbox';
   dialog.innerHTML = `
     <button type="button" class="lightbox__close" aria-label="Close">
-      <svg width="24" height="24" aria-hidden="true"><use href="/assets/global/icons.svg?id=68#close"></use></svg>
+      <svg width="24" height="24" aria-hidden="true"><use href="/assets/global/icons.svg?id=69#close"></use></svg>
     </button>
     <figure><img alt="" /><figcaption></figcaption></figure>`;
   document.body.append(dialog);

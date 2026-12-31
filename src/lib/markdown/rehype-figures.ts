@@ -49,6 +49,7 @@ function asMedia(img: Element): Element {
 /** <figure> with the image (or video) and, when there is one, the caption. */
 function figure(source: Readonly<Element>, zoomable = false): Element {
   const { img, caption } = splitCaption(source);
+  if (zoomable) img.properties.src = String(img.properties.src).replace('#zoom','');
   let media = asMedia(img);
   if (zoomable && media.tagName === 'img') {
     // Gallery photos sit inside a button, so keyboard users can open them too
@@ -80,7 +81,11 @@ export default defineHastPlugin({
         const parent = ctx.parent(node);
         if (parent?.type === 'element' && parent.tagName === 'li') return; // handled with its list below
         const img = onlyChild(node, 'img');
-        if (img) ctx.replaceNode(node, figure(img));
+        if (img) {
+          const src = String(img.properties.src ?? '');
+          const zoom = src.endsWith('#zoom');
+          ctx.replaceNode(node, figure(img,zoom));
+        } 
         return;
       }
 

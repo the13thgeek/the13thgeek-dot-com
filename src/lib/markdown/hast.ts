@@ -36,5 +36,5 @@ export function textOf(node: ElementContent): string {
 /** An icon from the site's sprite, like the Icon.astro component (decorative). */
 export const icon = (id: string) =>
   h('svg', { width: '24', height: '24', ariaHidden: 'true', className: ['icon'] }, [
-    h('use', { href: `/assets/global/icons.svg?id=68#${id}` }),
+    h('use', { href: `/assets/global/icons.svg?id=69#${id}` }),
   ]);
