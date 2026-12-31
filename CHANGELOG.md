@@ -7,12 +7,16 @@ and version numbers follow the [release rules in the README](README.md#releases)
 
 Versions 1.0 to 1.6 were the React site, which kept its own changelog.
 
-## [2.0.7] - 2026-12-30
+## [2.0.7] - 2026-12-31
 
 ### Added
 - [Field Notes] Bluesky sharing option
 - [Field Notes] Zoom capability on some images
 - [Field Notes] Added external link handling
+- [Field Notes] Added Spotify embed support
+
+### Fixed
+- [Field Notes] Evening posts now show the correct date
 
 ## [2.0.6] - 2026-12-28
 

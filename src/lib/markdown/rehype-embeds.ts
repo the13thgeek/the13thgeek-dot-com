@@ -16,7 +16,7 @@
 import { defineHastPlugin } from 'satteri';
 import { h, text, onlyChild, textOf, icon } from './hast';
 
-interface Video { provider: 'YouTube' | 'Vimeo'; player: string }
+interface Video { provider: 'YouTube' | 'Vimeo' | 'Spotify'; player: string }
 
 function videoFor(url: URL): Video | undefined {
   const host = url.hostname.replace(/^www\./, '');
@@ -28,6 +28,10 @@ function videoFor(url: URL): Video | undefined {
   }
   if (host === 'vimeo.com' && /^\/\d+$/.test(url.pathname)) {
     return { provider: 'Vimeo', player: `https://player.vimeo.com/video${url.pathname}?autoplay=1&dnt=1` };
+  }
+  if (host === 'open.spotify.com' && url.pathname.includes('/track/')) {
+    const trackId = url.pathname.split('/').pop();
+    return { provider: 'Spotify', player: `https://open.spotify.com/embed/track/${trackId}`}
   }
   return undefined;
 }
@@ -63,7 +67,9 @@ export default defineHastPlugin({
       const video = videoFor(url);
       if (video) {
         const name = title || `${video.provider} video`;
-        ctx.replaceNode(node, h('div', { className: ['embed', 'embed--video'], dataPlayer: video.player, dataTitle: name }, [
+        const classes = ['embed', 'embed--video'];
+        if (video.provider === 'Spotify') classes.push('embed--audio');
+        ctx.replaceNode(node, h('div', { className: classes, dataPlayer: video.player, dataTitle: name }, [
           h('a', { href, className: ['embed__play'] }, [
             playIcon(),
             h('span', { className: ['embed__title'] }, [text(name)]),
