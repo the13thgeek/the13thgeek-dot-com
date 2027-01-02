@@ -110,6 +110,8 @@ export const TOPICS: string[] = [
   'Events',
   'Cool Stuff',
   'Lost Chronicles',
+  'Time Capsule',
+  'Coffee Break',
   'Toy Photography',
   'Tech Blog',
   '(Mis)Adventures',

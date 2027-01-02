@@ -1,5 +1,5 @@
 ---
-title: "Lost Chronicles: EdgeWalk"
+title: "The CN Tower EdgeWalk"
 excerpt: "Acrophobia Warning! This is the single craziest thing I've done in my life so far - doing the CN Tower EdgeWalk! EdgeWalk is CN Tower’s most thrilling…"
 readingTime: 4
 pubDate: 2019-08-18T20:44:51.000Z

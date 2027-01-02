@@ -126,7 +126,11 @@ I also did another ritual which is to attend the annual Santa Claus parade so I 
 
 ## December 
 
-Other than the busy holiday season, this was when I found the motivation to go back to working on this website. I stepped back, had a second look at its design, and this time it finally clicked. What followed was a lot of late nights, and I finally wrote about projects I'd never properly documented before.
+Other than the busy holiday season, I was invited for the third time this year for an annual 12-hour charity Twitch stream organized by my good friend [@beastfighter1](https://www.twitch.tv/beastfighter1), dubbed [Beastmas 2026](https://tiltify.com/@beastfighter1/beastmas-2026). It's a fundraiser benefitting Youth Without Shelter, an organization serving homeless youth. Participants are fellow streamers joining in multiple gaming blocks including Mario Kart, Jackbox, and Family Feud amongst others. I participated in both the Mario Kart and Family Feud blocks - not only did our team win, but together we raised over $3,000 CAD for charity! I feel very honoured sharing the spotlight with these talented people and being part of a noble cause.
+
+![Beastmas 2026 stream grid with the host in a Christmas sweater at the centre and 21 streamers and avatars around him, including me in a Santa hat.](/assets/field-notes/2026-dec-beastmas.webp)
+
+This was also the month I found the motivation to go back to working on this website as well. I stepped back, had a second look at its design, and this time it finally clicked. What followed was a lot of late nights, and I finally wrote about projects I’d never properly documented before.
 
 It went live on Christmas night, and three days later I published the first post on it, exactly 15 years after I launched my first blog in Canada. Not a bad gift to myself!
 
