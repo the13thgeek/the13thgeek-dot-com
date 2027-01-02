@@ -15,8 +15,10 @@ export default defineConfig({
   redirects: {
     '/about': '/profile',
     '/field-notes/sakura-sightings': '/field-notes/sakura/',
+    '/field-notes/lost-chronicles-sakura': '/field-notes/sakura/',
     '/field-notes/lost-chronicles-edgewalk': '/field-notes/the-cn-tower-edgewalk/',
-    'lost-chronicles-meeting-pink-five': '/field-notes/meeting-pink-five/'
+    '/field-notes/lost-chronicles-meeting-pink-five': '/field-notes/meeting-pink-five/',
+
   },
   site: 'https://the13thgeek.com',
   integrations: [
