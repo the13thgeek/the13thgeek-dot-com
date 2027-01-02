@@ -1,5 +1,5 @@
 ---
-title: "Lost Chronicles: Meeting Pink Five!"
+title: "Meeting Pink Five!"
 excerpt: "As a kid growing up, I've always watched those superhero TV series from Japan as they were popular in Southeast Asia as local channels would pick them up and…"
 readingTime: 5
 pubDate: 2019-08-30T02:13:34.000Z
@@ -17,7 +17,7 @@ As a kid growing up, I've always watched those superhero TV series from Japan as
 
 Bioman is a team composed of five members, each are able to access superhuman strength through the Bio Particles in their DNAs that they use to defend Planet Earth from Neo Empire Gear.
 
-Thanks to an [article from the Tokusatsu Network](https://tokusatsunetwork.com/2014/08/the-tokusatsu-network-interviews-michiko-makino-biomans-pink-five/), I found out that one of the actors, Michiko Makino (the actor who played _Pink Five_) is running a family shop in Tokyo's Tsukiji Outer Market and is considered an attraction for the show's fans. I figured this might be a good chance to actually meet a Super Sentai actor in person so I added it as a part of my itinerary when I [travelled to Japan](/field-notes/lost-chronicles-sakura/) in early 2018.
+Thanks to an [article from the Tokusatsu Network](https://tokusatsunetwork.com/2014/08/the-tokusatsu-network-interviews-michiko-makino-biomans-pink-five/), I found out that one of the actors, Michiko Makino (the actor who played _Pink Five_) is running a family shop in Tokyo's Tsukiji Outer Market and is considered an attraction for the show's fans. I figured this might be a good chance to actually meet a Super Sentai actor in person so I added it as a part of my itinerary when I [travelled to Japan](/field-notes/sakura/) in early 2018.
 
 The Tsukiji Outer Market is one of the most popular places for the locals to obtain and eat fresh seafood. I arrived just past 8:30 in the morning and while moving through the crowd is quite the chore, I somewhat enjoyed the experience. It's giving me a small taste of what the locals do here every day.
 

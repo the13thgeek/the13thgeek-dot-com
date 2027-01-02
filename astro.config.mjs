@@ -14,7 +14,11 @@ export default defineConfig({
   // Old URLs that moved. Static builds get a tiny page that forwards to the new address.
   redirects: {
     '/about': '/profile',
-    '/field-notes/sakura-sightings': '/field-notes/lost-chronicles-sakura/',
+    '/field-notes/sakura-sightings': '/field-notes/sakura/',
+    '/field-notes/lost-chronicles-sakura': '/field-notes/sakura/',
+    '/field-notes/lost-chronicles-edgewalk': '/field-notes/the-cn-tower-edgewalk/',
+    '/field-notes/lost-chronicles-meeting-pink-five': '/field-notes/meeting-pink-five/',
+
   },
   site: 'https://the13thgeek.com',
   integrations: [
